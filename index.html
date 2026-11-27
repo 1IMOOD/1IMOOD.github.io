@@ -243,12 +243,21 @@ box.classList.add('show');
 function apply(d){
 if(!d)return;
 if(d.clips)renderClips(d.clips);
-renderLive(d.live);
+if('live' in d)renderLive(d.live);
 if(d.discord){$('members').textContent=d.discord.members??'—';$('online').textContent=d.discord.online??'—';}
 if(d.updated){$('upd').textContent='آخر تحديث: '+new Date(d.updated).toLocaleString('ar-SA',{dateStyle:'medium',timeStyle:'short'});}
 }
-async function load(){try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(r.ok)apply(await r.json());}catch(e){}}
-load();setInterval(load,60000);
+const DIRECT={live:false,clips:false,dc:false};
+async function load(){try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(r.ok){const d=await r.json();if(DIRECT.clips)delete d.clips;if(DIRECT.live)delete d.live;if(DIRECT.dc)delete d.discord;apply(d);}}catch(e){}}
+/* تحديث مباشر من Kick: حالة البث كل 15 ثانية */
+const K='https://kick.com/api/v2/channels/1imood';
+async function liveNow(){try{const r=await fetch(K,{cache:'no-store'});if(!r.ok)return;const ls=(await r.json()).livestream;DIRECT.live=true;renderLive(ls?{is_live:true,title:ls.session_title||'',viewers:ls.viewer_count??null,category:ls.categories?.[0]?.name||''}:{is_live:false});}catch(e){}}
+let lastClips='';
+async function clipsNow(){try{const r=await fetch(K+'/clips?sort=date&time=all',{cache:'no-store'});if(!r.ok)return;const arr=((await r.json()).clips||[]).slice(0,12).map(x=>({id:x.id,title:x.title,thumb:x.thumbnail_url,video:x.clip_url||x.video_url,duration:x.duration,views:x.views??x.view_count??null,created:x.created_at}));if(!arr.length)return;DIRECT.clips=true;const k=JSON.stringify(arr);if(k!==lastClips){lastClips=k;renderClips(arr);}}catch(e){}}
+async function dcNow(){try{const r=await fetch('https://discord.com/api/v9/invites/1imood?with_counts=true');if(!r.ok)return;const d=await r.json();DIRECT.dc=true;$('members').textContent=d.approximate_member_count;$('online').textContent=d.approximate_presence_count;}catch(e){}}
+load();liveNow();clipsNow();dcNow();
+setInterval(liveNow,15000);setInterval(clipsNow,120000);setInterval(dcNow,60000);setInterval(load,300000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){liveNow();clipsNow();}});
 
 /* مشغل الكليبات */
 const modal=$('modal'),vid=$('vid');let hls=null,hlsLib=null;
