@@ -91,6 +91,20 @@ h2 small{font-family:'Orbitron',sans-serif;font-size:.45em;color:#7CCBFF;directi
 .rules ol{list-style:none;margin:24px auto 0;padding:0;max-width:760px;display:flex;flex-direction:column;gap:10px}
 .rules li{display:flex;align-items:center;gap:16px;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);font-size:17px;line-height:1.6}
 .rules li i{font-style:normal;font-family:'Orbitron',sans-serif;font-weight:900;font-size:20px;color:#7CCBFF;width:26px;text-align:center;flex-shrink:0}
+.live-sec{display:none}.live-sec.show{display:block}
+.streams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.scard{position:relative;display:block;border-radius:26px;overflow:hidden;transition:transform .35s,box-shadow .35s}
+.scard:hover{transform:translateY(-6px);box-shadow:0 0 0 2px #FF3B3B,0 24px 60px -12px rgba(255,59,59,.5)}
+.sv{position:relative;display:block;aspect-ratio:16/9;background:#000;overflow:hidden}
+.sv iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
+.sv img{width:100%;height:100%;object-fit:cover;filter:saturate(1.1)}
+.ttplay{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:70px;height:70px;border-radius:50%;background:rgba(254,44,85,.85);display:flex;align-items:center;justify-content:center;box-shadow:0 0 30px rgba(254,44,85,.8)}
+.badge{position:absolute;top:14px;right:14px;display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:10px;font-weight:800;font-size:13px;direction:ltr}
+.badge i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.badge.kick{background:#53FC18;color:#04110A}.badge.tt{background:#FE2C55;color:#fff}
+.sbar{display:flex;flex-direction:column;gap:3px;padding:16px 20px}
+.sbar b{font-size:18px}.sbar span{color:#9FB0CC;font-size:14px}
+@media(max-width:700px){.streams{grid-template-columns:minmax(0,1fr)}}
 footer{margin-top:48px;text-align:center;color:#5D6A85;font-size:13px}
 .modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(2,4,10,.82);backdrop-filter:blur(8px)}
 .modal.show{display:flex}
@@ -124,10 +138,22 @@ a:focus-visible,button:focus-visible{outline:2px solid #7CCBFF;outline-offset:3p
 </div>
 </div>
 
-<div class="live gl" id="live">
-<div class="frame" id="liveFrame"></div>
-<div class="bar"><span><b style="display:block;font-size:18px" id="liveTitle">لايف الحين</b><span style="color:#9FB0CC;font-size:14px" id="liveMeta"></span></span><a class="btn pri neon" style="min-height:48px" href="https://kick.com/1imood">افتح في Kick</a></div>
+<section id="live" class="live-sec">
+<h2><span class="pulse" style="display:inline-block;width:14px;height:14px;border-radius:50%;background:#FF3B3B;margin-inline-end:10px;box-shadow:0 0 16px #FF3B3B"></span>البث المباشر <small>LIVE NOW</small></h2>
+<p class="sub" id="liveMeta">اختار المنصة اللي تبي تتابع منها</p>
+<div class="streams">
+<a class="scard gl" href="https://kick.com/1imood" aria-label="ادخل البث على Kick">
+<span class="sv" id="liveFrame"></span>
+<span class="badge kick"><i class="pulse"></i>LIVE · Kick</span>
+<span class="sbar"><b id="liveTitle">لايف الحين</b><span>اضغط وادخل البث على Kick</span></span>
+</a>
+<a class="scard gl" href="https://www.tiktok.com/@1imood_/live" aria-label="ادخل البث على TikTok">
+<span class="sv"><img id="tikThumb" src="https://files.kick.com/images/user/1133807/profile_image/conversion/f4f15b9a-099e-4562-9ad6-7d8caf2b23ff-fullsize.webp" alt=""><span class="ttplay"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 L20 12 L7 20 Z" fill="#fff"/></svg></span></span>
+<span class="badge tt"><i class="pulse"></i>LIVE · TikTok</span>
+<span class="sbar"><b>نفس البث على تيك توك</b><span>اضغط وادخل البث على TikTok</span></span>
+</a>
 </div>
+</section>
 
 <section id="accounts">
 <h2>حساباتي <small>LINKS</small></h2>
@@ -236,7 +262,8 @@ const box=$('live');
 if(on){
 if(!$('liveFrame').firstChild)$('liveFrame').innerHTML='<iframe src="https://player.kick.com/1imood?autoplay=true&muted=true" allowfullscreen allow="autoplay; fullscreen" title="بث 1IMOOD المباشر"></iframe>';
 $('liveTitle').textContent=l.title||'لايف الحين';
-$('liveMeta').textContent=[l.category,l.viewers!=null?l.viewers+' مشاهد':''].filter(Boolean).join(' · ');
+$('liveMeta').textContent=[l.category,l.viewers!=null?l.viewers+' مشاهد':'','اضغط على البث وتنتقل للمنصة'].filter(Boolean).join(' · ');
+if(l.thumb)$('tikThumb').src=l.thumb;
 box.classList.add('show');
 }else{box.classList.remove('show');$('liveFrame').innerHTML='';}
 }
@@ -251,7 +278,7 @@ const DIRECT={live:false,clips:false,dc:false};
 async function load(){try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(r.ok){const d=await r.json();if(DIRECT.clips)delete d.clips;if(DIRECT.live)delete d.live;if(DIRECT.dc)delete d.discord;apply(d);}}catch(e){}}
 /* تحديث مباشر من Kick: حالة البث كل 15 ثانية */
 const K='https://kick.com/api/v2/channels/1imood';
-async function liveNow(){try{const r=await fetch(K,{cache:'no-store'});if(!r.ok)return;const ls=(await r.json()).livestream;DIRECT.live=true;renderLive(ls?{is_live:true,title:ls.session_title||'',viewers:ls.viewer_count??null,category:ls.categories?.[0]?.name||''}:{is_live:false});}catch(e){}}
+async function liveNow(){try{const r=await fetch(K,{cache:'no-store'});if(!r.ok)return;const ls=(await r.json()).livestream;DIRECT.live=true;renderLive(ls?{is_live:true,title:ls.session_title||'',viewers:ls.viewer_count??null,category:ls.categories?.[0]?.name||'',thumb:ls.thumbnail?.url||''}:{is_live:false});}catch(e){}}
 let lastClips='';
 async function clipsNow(){try{const r=await fetch(K+'/clips?sort=date&time=all',{cache:'no-store'});if(!r.ok)return;const arr=((await r.json()).clips||[]).slice(0,12).map(x=>({id:x.id,title:x.title,thumb:x.thumbnail_url,video:x.clip_url||x.video_url,duration:x.duration,views:x.views??x.view_count??null,created:x.created_at}));if(!arr.length)return;DIRECT.clips=true;const k=JSON.stringify(arr);if(k!==lastClips){lastClips=k;renderClips(arr);}}catch(e){}}
 async function dcNow(){try{const r=await fetch('https://discord.com/api/v9/invites/1imood?with_counts=true');if(!r.ok)return;const d=await r.json();DIRECT.dc=true;$('members').textContent=d.approximate_member_count;$('online').textContent=d.approximate_presence_count;}catch(e){}}
