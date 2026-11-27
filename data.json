@@ -1,9 +1,6 @@
 {
  "live": {
-  "is_live": true,
-  "title": "اخبار جديده",
-  "viewers": 5,
-  "category": "Just Chatting"
+  "is_live": false
  },
  "clips": [
   {
@@ -62,8 +59,8 @@
   }
  ],
  "discord": {
-  "members": 767,
-  "online": 94
+  "members": 768,
+  "online": 96
  },
- "updated": "2026-11-27T20:26:45.770Z"
+ "updated": "2026-11-27T21:26:30.705Z"
 }
