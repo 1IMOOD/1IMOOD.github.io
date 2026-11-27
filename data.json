@@ -1,0 +1,56 @@
+{
+ "live": {
+  "is_live": false
+ },
+ "clips": [
+  {
+   "id": "clip_01M34V1XRTWWZBARH7CDCHJGQM",
+   "title": "هههههههه",
+   "thumb": "https://clips.kick.com/clips/0b/clip_01M34V1XRTWWZBARH7CDCHJGQM/thumbnail.webp",
+   "video": "https://clips.kick.com/clips/0b/clip_01M34V1XRTWWZBARH7CDCHJGQM/playlist.m3u8",
+   "duration": 30,
+   "views": 13,
+   "created": "2026-09-22T15:17:01Z"
+  },
+  {
+   "id": "clip_01M2NE8NZ8A3YESDYXS1H9ZWG1",
+   "title": "امشيككككك",
+   "thumb": "https://clips.kick.com/clips/36/clip_01M2NE8NZ8A3YESDYXS1H9ZWG1/thumbnail.webp",
+   "video": "https://clips.kick.com/clips/36/clip_01M2NE8NZ8A3YESDYXS1H9ZWG1/playlist.m3u8",
+   "duration": 19,
+   "views": 17,
+   "created": "2026-09-16T15:45:40Z"
+  },
+  {
+   "id": "clip_01M1PR6Z7ACS35D90TBD3VSSGN",
+   "title": "قادح ذا",
+   "thumb": "https://clips.kick.com/clips/c9/clip_01M1PR6Z7ACS35D90TBD3VSSGN/thumbnail.webp",
+   "video": "https://clips.kick.com/clips/c9/clip_01M1PR6Z7ACS35D90TBD3VSSGN/playlist.m3u8",
+   "duration": 30,
+   "views": 29,
+   "created": "2026-09-04T17:42:44Z"
+  },
+  {
+   "id": "clip_01KY0C3AMYD3XT5WPA4TAJXY8B",
+   "title": "اهينك",
+   "thumb": "https://clips.kick.com/clips/dc/clip_01KY0C3AMYD3XT5WPA4TAJXY8B/thumbnail.webp",
+   "video": "https://clips.kick.com/clips/dc/clip_01KY0C3AMYD3XT5WPA4TAJXY8B/playlist.m3u8",
+   "duration": 11,
+   "views": 43,
+   "created": "2026-07-20T18:20:23Z"
+  },
+  {
+   "id": "clip_01KS7RC8GGY3H6J64V75Y8SCBV",
+   "title": "40 kill",
+   "thumb": "https://clips.kick.com/clips/72/clip_01KS7RC8GGY3H6J64V75Y8SCBV/thumbnail.webp",
+   "video": "https://clips.kick.com/clips/72/clip_01KS7RC8GGY3H6J64V75Y8SCBV/playlist.m3u8",
+   "duration": 17,
+   "views": 104,
+   "created": "2026-05-22T11:51:19Z"
+  }
+ ],
+ "discord": {
+  "members": 805,
+  "online": 73
+ }
+}
