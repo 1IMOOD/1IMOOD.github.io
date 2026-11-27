@@ -76,9 +76,12 @@ h2 small{font-family:'Orbitron',sans-serif;font-size:.45em;color:#7CCBFF;directi
 .clip .meta{position:absolute;bottom:14px;right:16px;left:16px}
 .clip .meta b{display:block;font-size:17px;line-height:1.4}
 .clip .meta span{font-size:13px;color:#B9C4DC}
-.game{border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:16px;min-height:150px}
-.gi{width:52px;height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center}
-.game b{margin-top:auto;font-size:18px}
+.game{position:relative;overflow:hidden;border-radius:24px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:190px;border:1px solid rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+.gw{position:absolute;width:150px;height:150px;left:-28px;bottom:-34px;opacity:.16;transform:rotate(-12deg);transition:transform .5s,opacity .5s}
+.game:hover .gw{transform:rotate(0) scale(1.1);opacity:.28}
+.gi{position:relative;width:60px;height:60px;border-radius:18px;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px)}
+.game b{display:block;font-size:19px;text-shadow:0 2px 10px rgba(0,0,0,.4)}.game small{display:block;margin-top:4px;font-size:13px;color:rgba(255,255,255,.78)}
+.game>span:last-child{position:relative}
 .duo{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px}
 .duo>*{flex:1 1 320px;border-radius:24px;padding:22px;display:flex;align-items:center;gap:16px}
 .duo b{display:block;font-size:18px}.duo span{color:#9FB0CC;font-size:15px}
@@ -227,18 +230,18 @@ const ACC=[
 ['wa','واتساب','قناة التحديثات','https://whatsapp.com/channel/0029Vb9BhTyC1FuDtslM0b3E']
 ];
 const GAMES=[
-['Call of Duty','#3A4A2A','M12 3v4M12 17v4M3 12h4M17 12h4M12 8a4 4 0 1 0 0 8 4 4 0 1 0 0-8z'],
-['Valorant','#E0434F','M4 4l8 16 8-16M9 4l3 6 3-6'],
-['Rocket League','#1C7CFF','M3 14l2-5h10l4 5v3H3zM7 17a2 2 0 1 0 0 .1M16 17a2 2 0 1 0 0 .1'],
-['Fortnite','#7A3DFF','M5 19l9-9M14 4l6 6-3 3-6-6zM4 20l2-2'],
-['Roblox','#2E3440','M6 3l15 4-4 15-15-4zM10 10l4 1-1 4-4-1z']
+['Call of Duty','تصويب · FPS','#5B6B2F','#1E2410','<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.2" fill="#fff"/><path d="M12 1.5v5M12 17.5v5M1.5 12h5M17.5 12h5"/>'],
+['Valorant','تكتيكي 5 ضد 5','#FF4655','#3A0F17','<path d="M20.5 3.5L9 15"/><path d="M20.5 3.5l-1 5.5-8 8"/><path d="M8 13l3 3-4.5 4.5-3-3z"/><path d="M5 15.5l3.5 3.5"/>'],
+['Rocket League','سيارات وكورة','#1C7CFF','#0A2A66','<path d="M2.5 16.5l1.8-4.2a2 2 0 0 1 1.8-1.3h6.4a2 2 0 0 1 1.6.8l2.4 3.2 3 .6v2.4H2.5z"/><circle cx="7" cy="18.4" r="1.6" fill="#fff"/><circle cx="15.5" cy="18.4" r="1.6" fill="#fff"/><circle cx="17.5" cy="6" r="3.5"/><path d="M14.3 5.2l6.4 1.6M16.4 2.7l2.2 6.6"/>'],
+['Fortnite','باتل رويال','#A855F7','#2B0F5C','<path d="M4 20.5L14.5 10"/><path d="M9.5 4.5c4.3-2.2 9.2-1.4 11.5 1.8-3.1-.6-6 .3-7.8 2.5l-3.7-4.3z"/><path d="M3 15h4v4H3zM7 11h4v4H7z"/>'],
+['Roblox','عوالم وألعاب','#6B7280','#111827','<path d="M6.2 2.8l15 4-4 15-15-4z"/><path d="M10 9.6l2.2.6M13.8 10.6l2.2.6"/><path d="M9.6 14.4c1.6 1.5 4 2.1 6 1.6"/>']
 ];
 const RULES=['احترام جميع الأعضاء وعدم الإساءة لأي شخص.','يمنع السبام أو تكرار الرسائل بشكل مزعج.','يمنع السب والشتم وخطاب الكراهية.','يمنع نشر أي محتوى غير لائق أو +18.','استخدم الرومات الصحيحة لكل موضوع.','يمنع الإعلان أو النشر بدون إذن من الإدارة.','الالتزام بتعليمات الإدارة والمشرفين.','حافظ على أجواء السيرفر الودية والمنظمة.'];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
 
 $('accList').innerHTML=ACC.map(a=>`<a class="acc gl gc" href="${a[3]}"><span class="ico">${IC[a[0]]}</span><span><b>${a[1]}</b><span>${esc(a[2])}</span></span></a>`).join('');
-$('gameList').innerHTML=GAMES.map(g=>`<div class="game gl gc"><span class="gi" style="background:${g[1]};box-shadow:0 0 22px ${g[1]}"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="${g[2]}" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>${g[0]}</b></div>`).join('');
+$('gameList').innerHTML=GAMES.map(g=>`<div class="game gc" style="background:linear-gradient(145deg,${g[2]} 0%,${g[3]} 100%)"><svg class="gw" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">${g[4]}</svg><span class="gi"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${g[4]}</svg></span><span><b>${g[0]}</b><small>${g[1]}</small></span></div>`).join('');
 $('ruleList').innerHTML=RULES.map((r,i)=>`<li><i>${i+1}</i>${esc(r)}</li>`).join('');
 
 const fmtDur=s=>{s=Math.round(+s||0);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
