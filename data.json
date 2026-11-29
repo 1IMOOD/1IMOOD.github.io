@@ -1,6 +1,9 @@
 {
  "live": {
-  "is_live": false
+  "is_live": true,
+  "title": "مدري بس امش انت وهو",
+  "viewers": 8,
+  "category": "Roblox"
  },
  "clips": [
   {
@@ -60,7 +63,7 @@
  ],
  "discord": {
   "members": 766,
-  "online": 89
+  "online": 99
  },
- "updated": "2026-11-29T15:13:08.948Z"
+ "updated": "2026-11-29T16:02:27.176Z"
 }
