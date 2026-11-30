@@ -1,6 +1,9 @@
 {
  "live": {
-  "is_live": false
+  "is_live": true,
+  "title": "حلقة احلى نصيب ثم فالو",
+  "viewers": 3,
+  "category": "Just Chatting"
  },
  "clips": [
   {
@@ -60,7 +63,7 @@
  ],
  "discord": {
   "members": 758,
-  "online": 86
+  "online": 87
  },
- "updated": "2026-11-30T16:39:09.771Z"
+ "updated": "2026-11-30T17:41:15.210Z"
 }
