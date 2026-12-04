@@ -3,233 +3,312 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>1IMOOD</title>
-<meta name="description" content="1IMOOD — ستريمر ألعاب على Kick و TikTok. كل الحسابات والكليبات في مكان واحد.">
-<meta property="og:title" content="1IMOOD">
-<meta property="og:description" content="كل حساباتي وكليباتي في مكان واحد">
-<meta name="theme-color" content="#04060F">
+<title>1IMOOD | الصفحة الرسمية</title>
+<meta name="description" content="1IMOOD — ستريمر ألعاب على Kick و TikTok. البث المباشر والكليبات وكل الحسابات في مكان واحد.">
+<meta property="og:title" content="1IMOOD | الصفحة الرسمية">
+<meta property="og:description" content="البث المباشر والكليبات وكل الحسابات في مكان واحد">
+<meta name="theme-color" content="#03060E">
 <link rel="icon" href="https://files.kick.com/images/user/1133807/profile_image/conversion/f4f15b9a-099e-4562-9ad6-7d8caf2b23ff-fullsize.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Tajawal:wght@400;500;700;800;900&family=Orbitron:wght@600;800;900&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:#04060F;color:#F1F5FF;font-family:'Almarai',sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:#03060E;color:#EAF3FF;font-family:'Tajawal',sans-serif;overflow-x:clip;line-height:1.6}
 a{color:inherit;text-decoration:none}
 img{display:block}
-.bgfx{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5}
-.b1{width:520px;height:520px;background:#1C7CFF;top:-120px;left:-100px;animation:m1 16s ease-in-out infinite alternate}
-.b2{width:460px;height:460px;background:#00D4FF;top:30%;right:-120px;animation:m2 19s ease-in-out infinite alternate}
-.b3{width:560px;height:560px;background:#6A3DFF;bottom:-160px;left:20%;animation:m3 22s ease-in-out infinite alternate}
-@keyframes m1{to{transform:translate(40vw,30vh) scale(1.3)}}@keyframes m2{to{transform:translate(-35vw,40vh) scale(.8)}}@keyframes m3{to{transform:translate(20vw,-30vh) scale(1.2)}}
-.wrap{position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:24px 22px 64px}
-.gl{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
-.gc{transition:transform .35s,background .35s,box-shadow .35s}
-.gc:hover{transform:translateY(-6px);background:rgba(255,255,255,.11);box-shadow:0 0 0 1px rgba(110,200,255,.6),0 20px 60px -10px rgba(60,160,255,.45)}
-.neon{box-shadow:0 0 24px rgba(60,170,255,.65),inset 0 0 12px rgba(255,255,255,.25);transition:box-shadow .3s,transform .3s}
-.neon:hover{box-shadow:0 0 44px rgba(90,190,255,.95),inset 0 0 12px rgba(255,255,255,.35);transform:translateY(-2px)}
-.pulse{animation:p 1.3s infinite}@keyframes p{50%{opacity:.25}}
-.ring{animation:sp 10s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px 10px 18px;border-radius:999px}
+button{font:inherit;color:inherit}
+:root{--ice:#5CC8FF;--blue:#1C7CFF;--deep:#0A1430;--line:rgba(120,190,255,.18);--card:rgba(12,24,52,.55);--gold:#FFCF5A;--kick:#53FC18;--red:#FF3B4E}
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(900px 600px at 50% -10%,rgba(28,124,255,.28),transparent 60%),radial-gradient(700px 500px at 100% 60%,rgba(92,200,255,.10),transparent 60%),radial-gradient(700px 500px at 0% 90%,rgba(106,61,255,.12),transparent 60%)}
+.bg:after{content:"";position:absolute;inset:0;opacity:.35;background-image:linear-gradient(rgba(92,200,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(92,200,255,.06) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 50% 20%,#000 30%,transparent 75%)}
+.wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 20px}
+.orb{font-family:'Orbitron',sans-serif;direction:ltr}
+/* top bar */
+.top{position:sticky;top:12px;z-index:20;margin:12px auto 0;max-width:1180px;padding:0 20px}
+.topin{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 10px 8px 14px;border-radius:18px;background:rgba(6,12,28,.72);border:1px solid var(--line);backdrop-filter:blur(16px)}
 .brand{display:flex;align-items:center;gap:10px}
-.brand img{width:40px;height:40px;border-radius:50%}
-.orb{font-family:'Orbitron',sans-serif;font-weight:900;direction:ltr}
-.chip{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;font-size:14px;font-weight:700;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18)}
-.chip.on{background:#E5212B;border-color:#FF5A62}
-.dot{width:8px;height:8px;border-radius:50%;background:#8A97AD}
-.chip.on .dot{background:#fff;animation:p 1.3s infinite}
-.hero{padding:84px 0 60px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:20px}
-.lgw{position:relative;width:200px;height:200px}
-.lgw .ring{position:absolute;inset:-8px;border-radius:50%;background:conic-gradient(#00D4FF,#6A3DFF,#1C7CFF,#00D4FF)}
-.lgw img{position:relative;background:#0A1022;width:100%;height:100%;border-radius:50%;border:6px solid #04060F}
-h1{margin:0;font-size:clamp(52px,10vw,118px);line-height:1;letter-spacing:4px;text-shadow:0 0 30px rgba(60,170,255,.8)}
-.lead{margin:0;max-width:520px;font-size:19px;line-height:1.8;color:#B9C4DC}
-.btns{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:6px}
-.btn{min-height:56px;padding:0 30px;display:inline-flex;align-items:center;gap:10px;border-radius:18px;font-weight:800;font-size:17px}
-.btn.pri{background:#1C7CFF}
-.btn.sup{color:#FFD66B}
-section{padding-top:72px}
-h2{margin:0 0 8px;font-size:clamp(30px,4.5vw,46px);font-weight:800;line-height:1.15}
-h2 small{font-family:'Orbitron',sans-serif;font-size:.45em;color:#7CCBFF;direction:ltr;margin-inline-start:6px}
-.sub{margin:0 0 22px;color:#9FB0CC;font-size:16px}
-.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.g5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
-.cl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.acc{display:flex;align-items:center;gap:16px;padding:20px;border-radius:24px}
-.ico{width:54px;height:54px;flex-shrink:0;border-radius:18px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center}
-.ico svg{width:28px;height:28px}
-.acc b{display:block;font-size:18px}
-.acc span{font-size:14px;color:#9FB0CC;unicode-bidi:plaintext}
-.live{display:none;border-radius:28px;overflow:hidden}
-.live.show{display:block}
-.live .frame{position:relative;aspect-ratio:16/9;background:#000}
-.live iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.live .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px}
-.clip{position:relative;display:block;width:100%;aspect-ratio:16/10;border-radius:22px;overflow:hidden;cursor:pointer;border:1px solid rgba(255,255,255,.12);background:#0C1430;padding:0;color:inherit;font:inherit;text-align:right}
+.brand img{width:40px;height:40px;border-radius:12px;border:1px solid var(--line)}
+.brand b{font-family:'Black Ops One';font-size:20px;letter-spacing:1px;direction:ltr}
+.brand small{display:block;font-size:11px;color:#8FA7C8;margin-top:-4px}
+.pill{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;font-size:13px;font-weight:800;border:1px solid var(--line);background:rgba(255,255,255,.04)}
+.pill .d{width:8px;height:8px;border-radius:50%;background:#7C8BA5}
+.on .d{background:var(--red);box-shadow:0 0 10px var(--red);animation:p 1.2s infinite}
+.pill.on{border-color:rgba(255,59,78,.5);background:rgba(255,59,78,.12)}
+@keyframes p{50%{opacity:.3}}
+.tbtn{min-width:40px;height:40px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:rgba(255,255,255,.04);cursor:pointer;padding:0 12px;gap:6px;font-size:13px;font-weight:700}
+.tbtn:hover{border-color:var(--ice)}
+.tright{display:flex;gap:8px;align-items:center}
+/* hero */
+.hero{padding:56px 0 30px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.frame{position:relative;width:min(300px,70vw);aspect-ratio:1;display:flex;align-items:center;justify-content:center}
+.frame .c{position:absolute;width:34px;height:34px;border:2px solid var(--ice);opacity:.8}
+.c1{top:0;left:0;border-right:0!important;border-bottom:0!important}.c2{top:0;right:0;border-left:0!important;border-bottom:0!important}.c3{bottom:0;left:0;border-right:0!important;border-top:0!important}.c4{bottom:0;right:0;border-left:0!important;border-top:0!important}
+.ring{position:absolute;inset:10%;border-radius:50%;background:conic-gradient(from 0deg,var(--ice),transparent 30%,var(--blue) 50%,transparent 80%,var(--ice));animation:sp 8s linear infinite;filter:blur(.5px)}
+@keyframes sp{to{transform:rotate(360deg)}}
+.logo{position:relative;width:76%;aspect-ratio:1;border-radius:50%;border:6px solid #03060E;box-shadow:0 0 60px rgba(28,124,255,.45);background:#0A1022}
+.chipf{position:absolute;padding:6px 10px;border-radius:10px;background:rgba(6,12,28,.85);border:1px solid var(--line);font-size:11px;color:#8FA7C8;text-align:center;backdrop-filter:blur(8px)}
+.chipf b{display:block;font-family:'Orbitron';font-size:14px;color:#fff}
+.cf1{top:22%;left:-6%}.cf2{top:6%;right:-4%}.cf3{bottom:8%;left:2%}
+.name{margin:22px 0 0;font-family:'Black Ops One',sans-serif;font-weight:400;font-size:clamp(64px,14vw,150px);line-height:.95;letter-spacing:4px;color:transparent;-webkit-text-stroke:2px var(--ice);text-shadow:0 0 40px rgba(92,200,255,.35);direction:ltr;transform:skewX(-6deg)}
+.name span{color:#EAF3FF;-webkit-text-stroke:0}
+.slogan{font-family:'Orbitron';font-weight:800;letter-spacing:6px;color:var(--ice);font-size:14px;margin-top:6px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0 0}
+.tag{padding:6px 12px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-size:13px;font-weight:700;color:#B8CCE8}
+.bio{max-width:560px;margin:16px auto 0;font-size:18px;color:#B8CCE8}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}
+.btn{min-height:54px;padding:0 26px;border-radius:16px;display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:16px;border:1px solid transparent;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.p{background:linear-gradient(180deg,#6FD3FF,#1C7CFF);color:#03101F;box-shadow:0 10px 30px -8px rgba(28,124,255,.8)}
+.btn.s{border-color:var(--line);background:rgba(255,255,255,.05)}
+.btn.g{background:linear-gradient(180deg,#FFE08A,#F5B520);color:#2A1A00}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:26px 0 0}
+.stat{padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line);text-align:center}
+.stat b{display:block;font-family:'Orbitron';font-size:clamp(22px,3vw,30px);color:#fff}
+.stat span{font-size:13px;color:#8FA7C8}
+/* section head */
+.sec{padding-top:84px}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:24px;flex-wrap:wrap}
+.sh .t{display:flex;align-items:flex-end;gap:14px}
+.num{font-family:'Black Ops One';font-size:64px;line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(92,200,255,.55);direction:ltr}
+.sh h2{margin:0;font-size:clamp(28px,4vw,42px);font-weight:900;line-height:1.1}
+.sh small{display:block;font-family:'Orbitron';font-size:11px;letter-spacing:4px;color:var(--ice);margin-bottom:4px}
+.sh p{margin:6px 0 0;color:#8FA7C8;font-size:15px}
+.more{color:var(--ice);font-weight:800;font-size:15px;padding:8px 0}
+/* social arena */
+.arena{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.main{grid-column:1/-1;position:relative;overflow:hidden;border-radius:24px;padding:24px;background:linear-gradient(135deg,rgba(83,252,24,.10),rgba(12,24,52,.7) 45%);border:1px solid rgba(83,252,24,.35)}
+.main .row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.kmark{width:58px;height:58px;border-radius:16px;background:var(--kick);display:flex;align-items:center;justify-content:center}
+.main h3{margin:0;font-family:'Orbitron';font-size:22px;direction:ltr;text-align:right}
+.main .st{font-size:14px;color:#B8CCE8}
+.main .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
+.main .grid div{padding:12px;border-radius:14px;background:rgba(0,0,0,.25);text-align:center}
+.main .grid b{display:block;font-family:'Orbitron';font-size:20px}
+.main .grid span{font-size:12px;color:#8FA7C8}
+.kbtn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;border-radius:16px;background:var(--kick);color:#041004;font-weight:900;font-size:16px}
+.soc{display:flex;align-items:center;gap:14px;padding:16px;border-radius:20px;background:var(--card);border:1px solid var(--line);transition:transform .25s,border-color .25s}
+.soc:hover{transform:translateY(-4px);border-color:var(--ice)}
+.soc .ic{width:52px;height:52px;flex-shrink:0;border-radius:15px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.06)}
+.soc .ic svg{width:28px;height:28px}
+.soc .nm{flex:1}
+.soc small{display:block;font-family:'Orbitron';font-size:10px;letter-spacing:3px;color:#8FA7C8}
+.soc b{display:block;font-size:17px;unicode-bidi:plaintext;text-align:right}
+.soc .ds{font-size:13px;color:#8FA7C8}
+.soc .cnt{font-family:'Orbitron';font-size:14px;color:#fff;text-align:center}
+.soc .cnt span{display:block;font-family:'Tajawal';font-size:11px;color:#8FA7C8}
+/* theater */
+.theater{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:14px}
+.stage{border-radius:24px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.player{position:relative;aspect-ratio:16/9;background:#000}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.off{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:20px;background:radial-gradient(circle at 50% 40%,rgba(28,124,255,.25),#050A18 70%)}
+.off img{width:110px;height:110px;border-radius:50%;opacity:.85;filter:grayscale(.3)}
+.off b{font-size:22px}.off span{color:#8FA7C8}
+.sbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:14px 16px;border-top:1px solid var(--line)}
+.sbar .ttl{font-weight:800;font-size:16px;unicode-bidi:plaintext}
+.sbar .meta{display:flex;gap:8px;flex-wrap:wrap}
+.chat{display:flex;flex-direction:column;border-radius:24px;background:var(--card);border:1px solid var(--line);overflow:hidden;max-height:560px}
+.chat header{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--line);font-weight:800}
+.msgs{flex:1;overflow-y:auto;padding:10px;display:flex;flex-direction:column;gap:6px;min-height:260px;scrollbar-width:thin}
+.msg{padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.04);font-size:14px;line-height:1.5;animation:in .3s ease}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.msg b{font-size:13px;margin-inline-end:6px;unicode-bidi:plaintext}
+.msg .tx{unicode-bidi:plaintext;word-break:break-word}
+.msg img{display:inline-block;height:22px;vertical-align:middle}
+.empty{margin:auto;text-align:center;color:#8FA7C8;font-size:14px;padding:20px}
+.chat a.kbtn{margin:10px;min-height:46px;font-size:14px}
+/* clips */
+.clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.clip{position:relative;display:block;width:100%;aspect-ratio:16/10;border-radius:20px;overflow:hidden;cursor:pointer;border:1px solid var(--line);background:#0A1430;padding:0;text-align:right}
 .clip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .clip:hover img{transform:scale(1.07)}
-.clip .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,6,15,.1) 35%,rgba(4,6,15,.92))}
-.clip .tag{position:absolute;top:12px;right:12px;padding:4px 10px;border-radius:999px;background:rgba(4,6,15,.7);font-size:12px;font-weight:800;color:#7CCBFF}
-.clip .dur{position:absolute;top:12px;left:12px;padding:4px 10px;border-radius:999px;background:rgba(4,6,15,.7);font-size:12px;font-weight:800;direction:ltr}
-.clip .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:62px;height:62px;border-radius:50%;background:rgba(28,124,255,.55);display:flex;align-items:center;justify-content:center;box-shadow:0 0 24px rgba(60,170,255,.7)}
-.clip .meta{position:absolute;bottom:14px;right:16px;left:16px}
-.clip .meta b{display:block;font-size:17px;line-height:1.4}
-.clip .meta span{font-size:13px;color:#B9C4DC}
-.game{position:relative;overflow:hidden;border-radius:24px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:190px;border:1px solid rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
-.gw{position:absolute;width:150px;height:150px;left:-30px;bottom:-36px;object-fit:contain;opacity:.18;filter:blur(1px);transform:rotate(-12deg);transition:transform .5s,opacity .5s}
-.game:hover .gw{transform:rotate(0) scale(1.1);opacity:.28}
-.gi{position:relative;width:76px;height:76px;padding:6px;border-radius:20px;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px)}
-.gi img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))}
-.game b{display:block;font-size:19px;text-shadow:0 2px 10px rgba(0,0,0,.4)}.game small{display:block;margin-top:4px;font-size:13px;color:rgba(255,255,255,.78)}
+.clip .shd{position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(3,6,14,.95))}
+.clip .tg{position:absolute;top:10px;padding:4px 9px;border-radius:8px;background:rgba(3,6,14,.75);font-size:12px;font-weight:800}
+.clip .t1{right:10px;color:var(--kick)}.clip .t2{left:10px;direction:ltr}
+.clip .pl{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:rgba(28,124,255,.6);display:flex;align-items:center;justify-content:center;box-shadow:0 0 24px rgba(92,200,255,.7)}
+.clip .mt{position:absolute;bottom:12px;right:14px;left:14px}
+.clip .mt b{display:block;font-size:16px}.clip .mt span{font-size:12px;color:#B8CCE8}
+/* games */
+.g5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.game{position:relative;overflow:hidden;border-radius:22px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;min-height:190px;border:1px solid rgba(255,255,255,.14);transition:transform .3s}
+.game:hover{transform:translateY(-5px)}
+.gw{position:absolute;width:150px;height:150px;left:-30px;bottom:-36px;object-fit:contain;opacity:.18;transform:rotate(-12deg)}
+.gi{position:relative;width:74px;height:74px;padding:6px;border-radius:20px;background:rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.22)}
+.gi img{width:100%;height:100%;object-fit:contain}
+.game b{display:block;font-size:18px}.game small{display:block;font-size:13px;color:rgba(255,255,255,.8)}
 .game>span:last-child{position:relative}
-.duo{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px}
-.duo>*{flex:1 1 320px;border-radius:24px;padding:22px;display:flex;align-items:center;gap:16px}
-.duo b{display:block;font-size:18px}.duo span{color:#9FB0CC;font-size:15px}
-.com{display:flex;flex-wrap:wrap;gap:16px}
-.com>a{flex:1 1 300px;min-height:230px;border-radius:28px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
-.com b{display:block;font-size:28px;font-weight:800}
-.com span{font-size:16px;line-height:1.7}
-.rules{border-radius:32px;padding:clamp(24px,5vw,52px)}
-.rules h2{text-align:center;color:#7CCBFF;text-shadow:0 0 24px rgba(60,170,255,.6)}
-.rules ol{list-style:none;margin:24px auto 0;padding:0;max-width:760px;display:flex;flex-direction:column;gap:10px}
-.rules li{display:flex;align-items:center;gap:16px;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);font-size:17px;line-height:1.6}
-.rules li i{font-style:normal;font-family:'Orbitron',sans-serif;font-weight:900;font-size:20px;color:#7CCBFF;width:26px;text-align:center;flex-shrink:0}
-.live-sec{display:none}.live-sec.show{display:block}
-.streams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.scard{position:relative;display:block;border-radius:26px;overflow:hidden;transition:transform .35s,box-shadow .35s}
-.scard:hover{transform:translateY(-6px);box-shadow:0 0 0 2px #FF3B3B,0 24px 60px -12px rgba(255,59,59,.5)}
-.sv{position:relative;display:block;aspect-ratio:16/9;background:#000;overflow:hidden}
-.sv iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
-.sv img{width:100%;height:100%;object-fit:cover;filter:saturate(1.1)}
-.ttplay{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:70px;height:70px;border-radius:50%;background:rgba(254,44,85,.85);display:flex;align-items:center;justify-content:center;box-shadow:0 0 30px rgba(254,44,85,.8)}
-.badge{position:absolute;top:14px;right:14px;display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:10px;font-weight:800;font-size:13px;direction:ltr}
-.badge i{width:8px;height:8px;border-radius:50%;background:currentColor}
-.badge.kick{background:#53FC18;color:#04110A}.badge.tt{background:#FE2C55;color:#fff}
-.sbar{display:flex;flex-direction:column;gap:3px;padding:16px 20px}
-.sbar b{font-size:18px}.sbar span{color:#9FB0CC;font-size:14px}
-@media(max-width:700px){.streams{grid-template-columns:minmax(0,1fr)}}
-footer{margin-top:48px;text-align:center;color:#5D6A85;font-size:13px}
-.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(2,4,10,.82);backdrop-filter:blur(8px)}
+/* support + community */
+.sup{position:relative;overflow:hidden;border-radius:26px;padding:clamp(24px,4vw,44px);background:linear-gradient(135deg,rgba(255,207,90,.16),rgba(12,24,52,.7) 60%);border:1px solid rgba(255,207,90,.4);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.sup h3{margin:0 0 6px;font-size:clamp(26px,4vw,38px);font-weight:900}
+.sup p{margin:0;color:#D9CFA8}
+.com{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.com a{border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:14px;min-height:200px;justify-content:space-between;transition:transform .25s}
+.com a:hover{transform:translateY(-4px)}
+.com b{font-size:24px;font-weight:900}
+.rules{border-radius:26px;padding:clamp(22px,4vw,40px);background:var(--card);border:1px solid var(--line)}
+.rules ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rules li{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);font-size:16px}
+.rules li i{font-style:normal;font-family:'Orbitron';font-weight:900;color:var(--ice);font-size:18px;width:24px;text-align:center}
+footer{margin:70px 0 30px;padding-top:24px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;color:#6F86A8;font-size:13px}
+/* modal + toast */
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(2,4,10,.85);backdrop-filter:blur(8px)}
 .modal.show{display:flex}
-.mbox{width:min(960px,100%);border-radius:24px;overflow:hidden}
+.mbox{width:min(960px,100%);border-radius:22px;overflow:hidden;background:#071022;border:1px solid var(--line)}
 .mbox video{display:block;width:100%;max-height:70vh;background:#000}
-.mbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px}
-.x{min-width:44px;min-height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;font:inherit;font-weight:800;cursor:pointer;padding:0 14px}
-.empty{grid-column:1/-1;padding:40px;border-radius:24px;text-align:center;color:#9FB0CC}
-a:focus-visible,button:focus-visible{outline:2px solid #7CCBFF;outline-offset:3px}
-@media(max-width:860px){.g3,.cl{grid-template-columns:repeat(2,minmax(0,1fr))}.g5{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.g3,.cl{grid-template-columns:minmax(0,1fr)}.hero{padding:52px 0 40px}.lgw{width:150px;height:150px}.wrap{padding:14px 14px 48px}.brand .orb{font-size:15px}.chip{padding:8px 12px;font-size:13px}}
+.mbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px}
+.toast{opacity:0;position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(120px);z-index:60;padding:12px 18px;border-radius:14px;background:#0B1A36;border:1px solid var(--ice);font-weight:800;transition:transform .3s}
+.toast.show{transform:translateX(-50%);opacity:1}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+@media(max-width:960px){.theater{grid-template-columns:minmax(0,1fr)}.chat{max-height:420px}.g5{grid-template-columns:repeat(3,minmax(0,1fr))}.clips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.arena,.com,.rules ol{grid-template-columns:minmax(0,1fr)}.main .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.g5{grid-template-columns:repeat(2,minmax(0,1fr))}.clips{grid-template-columns:minmax(0,1fr)}.brand small,.tbtn span{display:none}.num{font-size:46px}.chipf{display:none}.hero{padding-top:36px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="bgfx" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<div class="bg" aria-hidden="true"></div>
+
+<div class="top"><div class="topin">
+<a class="brand" href="#top"><img src="https://files.kick.com/images/user/1133807/profile_image/conversion/f4f15b9a-099e-4562-9ad6-7d8caf2b23ff-fullsize.webp" alt=""><span><b>1IMOOD</b><small>الصفحة الرسمية</small></span></a>
+<div class="tright">
+<a class="pill" id="livePill" href="#live"><span class="d"></span><span id="livePillTx">أوفلاين</span></a>
+<button class="tbtn" id="share" type="button" aria-label="نسخ رابط الموقع"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>مشاركة</span></button>
+</div>
+</div></div>
+
 <div class="wrap">
 
-<header class="gl">
-<a class="brand" href="#top"><img src="https://files.kick.com/images/user/1133807/profile_image/conversion/f4f15b9a-099e-4562-9ad6-7d8caf2b23ff-fullsize.webp" alt=""><span class="orb" style="font-size:18px">1IMOOD</span></a>
-<a class="chip" id="chip" href="https://kick.com/1imood"><span class="dot"></span><span id="chipText">أوفلاين حالياً</span></a>
-</header>
-
-<div class="hero" id="top">
-<div class="lgw"><div class="ring"></div><img src="https://files.kick.com/images/user/1133807/profile_image/conversion/f4f15b9a-099e-4562-9ad6-7d8caf2b23ff-fullsize.webp" alt="شعار 1IMOOD"></div>
-<h1 class="orb">1IMOOD</h1>
-<p class="lead">ستريمر ألعاب على Kick و TikTok. هنا كل روابطي وكليباتي.</p>
-<div class="btns">
-<a class="btn pri neon" id="cta" href="https://kick.com/1imood">قناتي على Kick</a>
-<a class="btn sup gl gc" href="https://creators.sa/1imood"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z" fill="#FFD66B"/></svg>ادعمني</a>
+<section class="hero" id="top">
+<div class="frame">
+<i class="c c1"></i><i class="c c2"></i><i class="c c3"></i><i class="c c4"></i>
+<div class="ring"></div>
+<img class="logo" src="https://files.kick.com/images/user/1133807/profile_image/conversion/f4f15b9a-099e-4562-9ad6-7d8caf2b23ff-fullsize.webp" alt="شعار 1IMOOD">
+<div class="chipf cf1"><b id="hFollow">—</b>متابع Kick</div>
+<div class="chipf cf2"><b id="hMembers">—</b>عضو ديسكورد</div>
+<div class="chipf cf3" id="hLiveChip" style="display:none"><b id="hViewers">0</b>مشاهد الحين</div>
 </div>
+<h1 class="name">1I<span>MOOD</span></h1>
+<div class="slogan">ON AIR · GAMING</div>
+<div class="badges"><span class="tag">#ألعاب</span><span class="tag">#سوالف</span><span class="tag">#مسلسلات</span><span class="tag">#مباريات</span></div>
+<p class="bio">ستريمر ألعاب على Kick و TikTok بنفس الوقت. حيّاك تدخل اللايف وتصير من الشلة.</p>
+<div class="cta">
+<a class="btn p" id="heroCta" href="https://kick.com/1imood"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z" fill="currentColor"/></svg><span id="heroCtaTx">قناتي على Kick</span></a>
+<a class="btn s" href="https://discord.gg/1imood">سيرفر الديسكورد</a>
+<a class="btn g" href="https://creators.sa/1imood">ادعمني</a>
 </div>
-
-<section id="live" class="live-sec">
-<h2><span class="pulse" style="display:inline-block;width:14px;height:14px;border-radius:50%;background:#FF3B3B;margin-inline-end:10px;box-shadow:0 0 16px #FF3B3B"></span>البث المباشر <small>LIVE NOW</small></h2>
-<p class="sub" id="liveMeta">اختار المنصة اللي تبي تتابع منها</p>
-<div class="streams">
-<a class="scard gl" href="https://kick.com/1imood" aria-label="ادخل البث على Kick">
-<span class="sv" id="liveFrame"></span>
-<span class="badge kick"><i class="pulse"></i>LIVE · Kick</span>
-<span class="sbar"><b id="liveTitle">لايف الحين</b><span>اضغط وادخل البث على Kick</span></span>
-</a>
-<a class="scard gl" href="https://www.tiktok.com/@1imood_/live" aria-label="ادخل البث على TikTok">
-<span class="sv"><img id="tikThumb" src="https://files.kick.com/images/user/1133807/profile_image/conversion/f4f15b9a-099e-4562-9ad6-7d8caf2b23ff-fullsize.webp" alt=""><span class="ttplay"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 L20 12 L7 20 Z" fill="#fff"/></svg></span></span>
-<span class="badge tt"><i class="pulse"></i>LIVE · TikTok</span>
-<span class="sbar"><b>نفس البث على تيك توك</b><span>اضغط وادخل البث على TikTok</span></span>
-</a>
+<div class="stats" style="width:100%">
+<div class="stat"><b id="sFollow">—</b><span>متابع على Kick</span></div>
+<div class="stat"><b id="sMembers">—</b><span>عضو بالديسكورد</span></div>
+<div class="stat"><b id="sOnline">—</b><span>متصل الحين</span></div>
+<div class="stat"><b>6</b><span>منصات</span></div>
 </div>
 </section>
 
-<section id="accounts">
-<h2>حساباتي <small>LINKS</small></h2>
-<p class="sub">اضغط على أي حساب ويفتح لك مباشرة</p>
-<div class="g3" id="accList"></div>
+<section class="sec" id="socials">
+<div class="sh"><div class="t"><span class="num">01</span><div><small>SOCIAL ARENA</small><h2>ساحة التواصل</h2><p>كل منصاتي في مكان واحد — اختار ساحتك.</p></div></div></div>
+<div class="arena">
+<div class="main">
+<div class="row">
+<div style="display:flex;align-items:center;gap:14px">
+<span class="kmark"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M4 3h5v6h2V6h2V3h5v6h-2v2h-2v2h2v2h2v6h-5v-3h-2v-3H9v6H4z" fill="#041004"/></svg></span>
+<div><small class="orb" style="font-size:11px;letter-spacing:3px;color:#9BF77A">KICK · MAIN STAGE</small><h3>1imood</h3><div class="st" id="kStatus">البث الأساسي والتفاعل المباشر</div></div>
+</div>
+<span class="pill" id="kPill"><span class="d"></span><span id="kPillTx">أوفلاين</span></span>
+</div>
+<div class="grid">
+<div><b id="kViewers">—</b><span>مشاهد الحين</span></div>
+<div><b id="kUptime">—</b><span>على الهوا من</span></div>
+<div><b id="kFollow">—</b><span>متابع</span></div>
+</div>
+<a class="kbtn" href="https://kick.com/1imood" id="kBtn">تابعني على Kick</a>
+</div>
+<div id="socList" style="display:contents"></div>
+</div>
 </section>
 
-<section id="games">
-<h2>وش ألعب <small>GAMES</small></h2>
-<p class="sub">الألعاب اللي تشوفها في بثوثي</p>
+<section class="sec" id="live">
+<div class="sh"><div class="t"><span class="num">02</span><div><small>LIVE THEATER</small><h2>مسرح البث المباشر</h2><p id="thSub">البث يطلع هنا أول ما أفتح لايف</p></div></div></div>
+<div class="theater">
+<div class="stage">
+<div class="player" id="player">
+<div class="off" id="offCard"><img src="https://files.kick.com/images/user/1133807/profile_image/conversion/f4f15b9a-099e-4562-9ad6-7d8caf2b23ff-fullsize.webp" alt=""><b>المسرح مقفل الحين</b><span>تابعني على Kick عشان يوصلك تنبيه أول ما أبدأ</span></div>
+</div>
+<div class="sbar">
+<span class="ttl" id="sTitle">1IMOOD · أوفلاين</span>
+<span class="meta"><span class="pill" id="sCat" style="display:none"></span><span class="pill orb" id="sUp" style="display:none"></span><span class="pill" id="sView" style="display:none"></span></span>
+</div>
+</div>
+<div class="chat">
+<header><span>شات البث المباشر</span><span class="pill" id="chatState"><span class="d"></span><span id="chatStateTx">يتصل…</span></span></header>
+<div class="msgs" id="msgs"><div class="empty" id="chatEmpty">الشات هادي الحين… أول ما أحد يكتب في شات Kick بيطلع هنا مباشرة</div></div>
+<a class="kbtn" href="https://kick.com/1imood">شارك في الشات على Kick</a>
+</div>
+</div>
+</section>
+
+<section class="sec" id="clips">
+<div class="sh"><div class="t"><span class="num">03</span><div><small>CLIPS</small><h2>الكليبات</h2><p>تتحدث لحالها من قناتي في Kick</p></div></div><a class="more" href="https://kick.com/1imood/clips">كل الكليبات على Kick ←</a></div>
+<div class="clips" id="clipList"></div>
+</section>
+
+<section class="sec" id="games">
+<div class="sh"><div class="t"><span class="num">04</span><div><small>GAMES</small><h2>وش ألعب</h2><p>الألعاب اللي تشوفها في بثوثي</p></div></div></div>
 <div class="g5" id="gameList"></div>
-<div class="duo">
-<div class="gl gc"><span class="gi" style="background:#6A3DFF;flex-shrink:0"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v11H3zM8 21h8M12 17v4" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg></span><span><b>نتابع مسلسلات مع بعض</b><span>على البث</span></span></div>
-<a class="gl gc" href="https://discord.gg/1imood"><span class="gi" style="background:#5865F2;flex-shrink:0"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span><b>نتابع المباريات</b><span>في سيرفر الديسكورد</span></span></a>
+</section>
+
+<section class="sec" id="support">
+<div class="sh"><div class="t"><span class="num">05</span><div><small>SUPPORT</small><h2>ساحة الدعم</h2><p>كل دعم يفرق معي ويخلي البث يستمر.</p></div></div></div>
+<div class="sup">
+<div><h3>ادعم البث 💛</h3><p>دعمك يساعدني أطوّر البث والمحتوى. كل اسم يدعم محفوظ في قلبي.</p></div>
+<a class="btn g" href="https://creators.sa/1imood">ادعم عبر creators.sa ←</a>
 </div>
 </section>
 
-<section id="clips">
-<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px">
-<div><h2>الكليبات <small>CLIPS</small></h2><p class="sub">تتحدث لحالها من قناتي في Kick</p></div>
-<a href="https://kick.com/1imood/clips" style="color:#7CCBFF;font-weight:800;padding:10px 0;margin-bottom:22px">كل الكليبات على Kick</a>
-</div>
-<div class="cl" id="clipList"></div>
-</section>
-
-<section id="community">
-<h2>انضم للمجتمع</h2>
-<p class="sub"><span class="pulse" style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#3BE07A;margin-inline-end:6px"></span><span id="online">—</span> متصل الحين في الديسكورد</p>
+<section class="sec" id="community">
+<div class="sh"><div class="t"><span class="num">06</span><div><small>COMMUNITY</small><h2>انضم للمجتمع</h2><p><span id="cOnline">—</span> متصل الحين في الديسكورد</p></div></div></div>
 <div class="com">
-<a class="gc" href="https://discord.gg/1imood" style="background:#5865F2"><svg width="54" height="54" viewBox="0 0 24 24"><path d="M5 6c2-1.3 4-1.8 5-2l.5 1h3l.5-1c1 .2 3 .7 5 2 1.5 3 2.5 6.5 2 11-1.8 1.4-3.6 2.2-5 2.5l-1-2c.9-.3 1.7-.7 2.3-1.2-3.5 1.6-8.1 1.6-11.6 0 .6.5 1.4.9 2.3 1.2l-1 2c-1.4-.3-3.2-1.1-5-2.5-.5-4.5.5-8 2-11z" fill="#fff"/><circle cx="9" cy="12.5" r="1.7" fill="#5865F2"/><circle cx="15" cy="12.5" r="1.7" fill="#5865F2"/></svg><span><b>سيرفر الديسكورد</b><span style="color:#E0E3FF"><span id="members">—</span> عضو · حياكم الله بسيرفري</span></span></a>
-<a class="gc gl" href="https://whatsapp.com/channel/0029Vb9BhTyC1FuDtslM0b3E" style="background:rgba(16,70,44,.55)"><svg width="54" height="54" viewBox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5z" fill="#25D366"/><path d="M9 7.5c.3 0 .6 0 .8.5l.8 1.8c.1.3 0 .5-.2.8l-.6.7c.8 1.5 2 2.6 3.4 3.3l.7-.8c.2-.3.5-.3.8-.2l1.8.8c.4.2.5.5.4.8-.2 1.2-1.3 2-2.5 1.9-3.5-.4-6.6-3.5-7-7-.1-1.2.7-2.3 1.6-2.6z" fill="#fff"/></svg><span><b>قناة الواتساب</b><span style="color:#B6E8CF">ما يطلع رقمك ولا معلوماتك، فقط تحديثات للبث.</span></span></a>
-<a class="gc gl" href="https://creators.sa/1imood" style="background:rgba(90,66,10,.5)"><svg width="54" height="54" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z" fill="#FFD66B"/></svg><span><b>ادعم البث</b><span style="color:#F0DFAE">كل دعم يفرق معي · creators.sa/1imood</span></span></a>
+<a href="https://discord.gg/1imood" style="background:linear-gradient(135deg,#5865F2,#3B44B8)"><svg width="54" height="54" viewBox="0 0 24 24"><path d="M5 6c2-1.3 4-1.8 5-2l.5 1h3l.5-1c1 .2 3 .7 5 2 1.5 3 2.5 6.5 2 11-1.8 1.4-3.6 2.2-5 2.5l-1-2c.9-.3 1.7-.7 2.3-1.2-3.5 1.6-8.1 1.6-11.6 0 .6.5 1.4.9 2.3 1.2l-1 2c-1.4-.3-3.2-1.1-5-2.5-.5-4.5.5-8 2-11z" fill="#fff"/><circle cx="9" cy="12.5" r="1.7" fill="#5865F2"/><circle cx="15" cy="12.5" r="1.7" fill="#5865F2"/></svg><span><b>سيرفر الديسكورد</b><br><span style="color:#E0E3FF"><span id="cMembers">—</span> عضو · سوالف ومباريات وفعاليات</span></span></a>
+<a href="https://whatsapp.com/channel/0029Vb9BhTyC1FuDtslM0b3E" style="background:linear-gradient(135deg,#128C4A,#0B4D2A)"><svg width="54" height="54" viewBox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5z" fill="#25D366"/><path d="M9 7.5c.3 0 .6 0 .8.5l.8 1.8c.1.3 0 .5-.2.8l-.6.7c.8 1.5 2 2.6 3.4 3.3l.7-.8c.2-.3.5-.3.8-.2l1.8.8c.4.2.5.5.4.8-.2 1.2-1.3 2-2.5 1.9-3.5-.4-6.6-3.5-7-7-.1-1.2.7-2.3 1.6-2.6z" fill="#fff"/></svg><span><b>قناة الواتساب</b><br><span style="color:#C9F2DA">ما يطلع رقمك ولا معلوماتك، فقط تحديثات للبث.</span></span></a>
 </div>
 </section>
 
-<section id="rules">
-<div class="rules gl">
-<h2>القوانين</h2>
-<p class="sub" style="text-align:center;margin:0;color:#B9C4DC">يرجى قراءة القوانين قبل المشاركة</p>
-<ol id="ruleList"></ol>
-<p style="text-align:center;margin:24px 0 0;color:#7CCBFF;font-size:17px;font-weight:700">معاً نصنع مجتمعاً أفضل</p>
-</div>
+<section class="sec" id="rules">
+<div class="sh"><div class="t"><span class="num">07</span><div><small>RULES</small><h2>القوانين</h2><p>يرجى قراءة القوانين قبل المشاركة</p></div></div></div>
+<div class="rules"><ol id="ruleList"></ol><p style="text-align:center;margin:20px 0 0;color:var(--ice);font-weight:800">معاً نصنع مجتمعاً أفضل</p></div>
 </section>
 
-<footer><span class="orb">© 2026 1IMOOD</span><br><span id="upd"></span></footer>
+<footer><span class="orb">© 2026 1IMOOD — جميع الحقوق محفوظة</span><span id="upd"></span></footer>
 </div>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="مشغل الكليب">
-<div class="mbox gl">
-<video id="vid" controls playsinline></video>
-<div class="mbar"><b id="mTitle" style="font-size:18px"></b><span style="display:flex;gap:8px"><a class="x" id="mOpen" href="https://kick.com/1imood/clips" style="display:inline-flex;align-items:center">افتح في Kick</a><button class="x" id="mClose" type="button">إغلاق</button></span></div>
+<div class="mbox"><video id="vid" controls playsinline></video>
+<div class="mbar"><b id="mTitle"></b><span style="display:flex;gap:8px"><a class="tbtn" id="mOpen" href="https://kick.com/1imood/clips">افتح في Kick</a><button class="tbtn" id="mClose" type="button">إغلاق</button></span></div></div>
 </div>
-</div>
+<div class="toast" id="toast">تم نسخ رابط الموقع ✅</div>
 
 <script>
 {
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>{n=+n;if(!isFinite(n))return'—';if(n>=1e6)return(n/1e6).toFixed(1)+'M';if(n>=1e3)return(n/1e3).toFixed(n>=1e4?0:1)+'K';return String(n)};
 const IC={
-kick:'<svg viewBox="0 0 24 24"><path d="M4 3h5v6h2V6h2V3h5v6h-2v2h-2v2h2v2h2v6h-5v-3h-2v-3H9v6H4z" fill="#53FC18"/></svg>',
 tiktok:'<svg viewBox="0 0 24 24"><path d="M15.5 2c.4 2.6 2 4.3 4.6 4.6v3.3c-1.7 0-3.3-.5-4.6-1.4v6.6a6 6 0 1 1-6-6h.8v3.4a2.7 2.7 0 1 0 1.9 2.6V2z" fill="#fff"/></svg>',
 yt:'<svg viewBox="0 0 36 26"><rect width="36" height="26" rx="7" fill="#FF2D2D"/><path d="M14 7l10 6-10 6z" fill="#fff"/></svg>',
 x:'<svg viewBox="0 0 24 24"><path d="M3 3h5l13 18h-5z" fill="#fff"/><path d="M20 3L4 21" stroke="#fff" stroke-width="2"/></svg>',
 dc:'<svg viewBox="0 0 24 24"><path d="M5 6c2-1.3 4-1.8 5-2l.5 1h3l.5-1c1 .2 3 .7 5 2 1.5 3 2.5 6.5 2 11-1.8 1.4-3.6 2.2-5 2.5l-1-2c.9-.3 1.7-.7 2.3-1.2-3.5 1.6-8.1 1.6-11.6 0 .6.5 1.4.9 2.3 1.2l-1 2c-1.4-.3-3.2-1.1-5-2.5-.5-4.5.5-8 2-11z" fill="#fff"/><circle cx="9" cy="12.5" r="1.7" fill="#5865F2"/><circle cx="15" cy="12.5" r="1.7" fill="#5865F2"/></svg>',
-wa:'<svg viewBox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5z" fill="#25D366"/><path d="M9 7.5c.3 0 .6 0 .8.5l.8 1.8c.1.3 0 .5-.2.8l-.6.7c.8 1.5 2 2.6 3.4 3.3l.7-.8c.2-.3.5-.3.8-.2l1.8.8c.4.2.5.5.4.8-.2 1.2-1.3 2-2.5 1.9-3.5-.4-6.6-3.5-7-7-.1-1.2.7-2.3 1.6-2.6z" fill="#fff"/></svg>'
+wa:'<svg viewBox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5z" fill="#25D366"/><path d="M9 7.5c.3 0 .6 0 .8.5l.8 1.8c.1.3 0 .5-.2.8l-.6.7c.8 1.5 2 2.6 3.4 3.3l.7-.8c.2-.3.5-.3.8-.2l1.8.8c.4.2.5.5.4.8-.2 1.2-1.3 2-2.5 1.9-3.5-.4-6.6-3.5-7-7-.1-1.2.7-2.3 1.6-2.6z" fill="#fff"/></svg>',
+sup:'<svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z" fill="#FFCF5A"/></svg>'
 };
-const ACC=[
-['kick','Kick','kick.com/1imood','https://kick.com/1imood'],
-['tiktok','تيك توك','@1imood_','https://www.tiktok.com/@1imood_'],
-['yt','يوتيوب','@1IMOOD','https://youtube.com/@1IMOOD'],
-['x','X','@imood_1','https://x.com/imood_1'],
-['dc','ديسكورد','discord.gg/1imood','https://discord.gg/1imood'],
-['wa','واتساب','قناة التحديثات','https://whatsapp.com/channel/0029Vb9BhTyC1FuDtslM0b3E']
+const SOC=[
+['tiktok','TIKTOK','@1imood_','لايفات ومقاطع من البث','https://www.tiktok.com/@1imood_',null],
+['yt','YOUTUBE','@1IMOOD','فيديوهات ومقاطع كاملة','https://youtube.com/@1IMOOD',null],
+['x','X · TWITTER','@imood_1','أخبار وتحديثات سريعة','https://x.com/imood_1',null],
+['dc','DISCORD','discord.gg/1imood','بيت المجتمع والمباريات','https://discord.gg/1imood','dc'],
+['wa','WHATSAPP','قناة التحديثات','تنبيهات البث بدون ما يطلع رقمك','https://whatsapp.com/channel/0029Vb9BhTyC1FuDtslM0b3E',null],
+['sup','SUPPORT','creators.sa/1imood','ادعم البث','https://creators.sa/1imood',null]
 ];
+$('socList').innerHTML=SOC.map(s=>`<a class="soc" href="${s[4]}"><span class="ic">${IC[s[0]]}</span><span class="nm"><small>${s[1]}</small><b>${esc(s[2])}</b><span class="ds">${s[3]}</span></span>${s[5]?`<span class="cnt"><span id="socDc">—</span><span>عضو</span></span>`:''}<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8FA7C8" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></a>`).join('');
+
 const GAMES=[
 ['Call of Duty','تصويب · FPS','#5B6B2F','#1E2410','data:image/webp;base64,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'],
 ['Valorant','تكتيكي 5 ضد 5','#FF4655','#3A0F17','data:image/webp;base64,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'],
@@ -237,82 +316,83 @@ const GAMES=[
 ['Fortnite','باتل رويال','#A855F7','#2B0F5C','data:image/webp;base64,UklGRmYDAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSP0AAAABgBzb2tvk/Rp5q63HjdjkVI2aIEMDsRSPy0hdEFfK3/c/cnwsGSKCcds2kqTZ4zUNyBXgtaEHDLZ2JwUjf9TIYrK7NQB6Ae+bAEsHM8o4O1gCkncJyM4eyK41BaztyIezDO/9plif0mujjFY7p+tI37kjd7ZOKb2l52+uSJDTjHKaMUfy6tmInVNQ7+IGEoSQzaJRUouzLIQUV2woasMrpBhem6vidj0ETllR1oqn6C+i6WJx0d9hR2E77uyxUabh3pimjHFcUFz5h/z3nz/QFPKPfpfR70r6XUy/6+l3Sf2uqt+F9bu2fJeX3xXo7yLUdx3yu5RfsquR3wUBAFZQOCBCAgAAMA8AnQEqYABgAD6VRphJpaQwJqq6qqoAEolAJ2TUIc8/YOwLyrSr/HXoAPMB5wGnQby//pUe2yFi/tIACz/RwtsF3WLAzti+9K8CL/1t4vrMfVndghvrcMaB0xTsEhnACeki1lH1AhQJY/psd4QXde/DWHMVvSHqex4byF54lv6AAAD+y/8tiqQ7AVFrfX2hMHwpv+wA5kbmvicifKBmegtHx7dym5TYoMl2hX/ZDuy3YbdumRM55pvPuRvN1Dv5abmu14W3C9fMvOJFdIwTv8t7XYfPhN33jV89qP0kgqOpJW9MlN+o9jzD09nR4FGlnfx+ChtIVuSslh/DpoTPgDyGssWq5W8I/CuNY4N9YL7xPL5pS4x8ToSKnJO1zjx7XLFqh5EEvW1dmqKlhQtOUk1d7whb4XaZtEydKy0uJlXbj5InfNGMABMP3wSaePH3gfE1M6FP+EHV3IQWN4haABgIKjcEK56+aAw6zcObXKrdlGHVumwPKcxGvLkIDSBAfYcWlx4oUti555nTyEpHez9CwRdyVeUEGD92KlSroAEYStZBfY6FyFlzfXR8MFt5KolKRW1MyNd++o1UlTMW3KoHHqXhei2vWSZzX3MD6q7GqDi0B7EQlan5ja/NWSFFR73/+sAQWVf1Jk5su7nsEWI1FUcwB7efcj7S/d5iq3GWUf4QG7Zg/VBrU1J/6Bbz5HZg8BB4TRbiR0//sJGYkefx5DO83JiiGi86PFW3i2Pdc1i3gYgbB/dKgRHukdQAAAA='],
 ['Roblox','عوالم وألعاب','#6B7280','#111827','data:image/webp;base64,UklGRkAMAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSEAGAAABsIb/nyFJ0u8fkTVajde2bdu2bdu2bdu2bdv2eGa3OyszIv6/F9U7/a+svOfeRsQE4P9VJ3UHaXipMz8rAN/wUlOCGX6+eOf5AMCJ1JHHsqPJn+67YskGWkVEakU8Lk1dBcmRX7246eyTo9V7qRGRpxgYy5DIEN48afPpBwBAw0tNOMz7oyaSVI2RJD975IJV5/KAeCd14LEbS/63ppBIjv/+zqNWEbQ6Jx3mcLzmE9EaQ0mSY159ev9pGgAk89JBgiGvMvSCpKaYSPLfn49dbgYAyLyTDnFYjCVtVTUUJH++cN/l+wIQJ9IJgi01N+pRmznJMc9du8XUaBURqRj8IwztIBmbTZL5Ty8fsvzUaPVeKtX3t6RtIplCGUnGz6/aa5GhAqCRSVUEC4TASqrGpCRHv3flNktPCiBzUgmPK5iq0WOKkWQc88zZWw1Fq3PSvneoFSKpsYwki2/fOn6WvgDgvZM2OMz6a9VaUwyJZD72mjXn7gfAeSdWGXbKtQNIqmoolWzee+R6k6GNDVzIwM7VMo9k8coDR8w3qbdxMuiljiKZijyS/PW7TZFZeCwzlqmzSKZQNvnbPPA2O8XAOizSbfAwFLhLWdZC5OnSx2bg64x1oPrzTHA2C4/QVAv8GiI2h7BkHQY+LB6m7mamWijDqhCbIR/Wg6ZiBhvBUrmyDks+1Remgj2YrDRqlZq6N0zF4TFGq9aUVCtSch2ICQZ/R7VRvnPvz0oyFSFVIOqH09t4rDFBjZr5cph5k9M//L0gU1Fqu0rekdlkOJ8lbVMaBACTzbHDfW92kbFZtifwKDgLcXjEKvJND3EOAAavftS9JalFSGaJI5aEh6HDbF8y2nRzdwgAcd4D6DfPuhd3NWkf+fE0cBYZ9mBB24JLwqFHcd4DQN95b/i8MNPbMhELhzOY2wR+OOy/WsUJAMwzXo007YUMhoKBr7C0yXk2BL32/gAaK/9ZG97CYcGiSduSeyPrneB2JquX+0MsBJux2ybxz8XheyUY9jHV6k542D7JaFPy+Ya4XjksN9YqhSPgLASD/g20Oh8evfY4MCXahr+mhalg0X9zG9V8MwMR3Mtgo/p9Xxsvt1KN+Ou0cL1ymO4TRpuSl8DW4Tm7l/pBeuWxQZ6STc6VIRYOM35rlXg8HAyOYJOmmrrmgLNoyL5RjRjXhPRK0Oc2ljYF7+kLsfA4g4mmyp9mMJl9BJNNF4+Eh6HDwBcYbSLvyAS9dtiABU217NoEDQuPBf9ksjoDAMTJRAEnM7cJfH0yOJuNupPaMP398BpDAMBlTv6r/++qNiXvQAZDgbuegfZFfufOS0wFQLyXHqYPgbYxHilGU7zYBo1FIPnh8fvMDgDixGGbWNgof58FzmahP5nMWkNekvzqkWNXHQhA8ASTTeInXmCzEyPbHZsFyXFf3rDrAv0G/kK1iXoNnAlwNkPbSMYQSXLssy9GpRFXhtgM+YqpCiQ1JaW96oiZbASLM7HKKVlFPtaAqcOOqayUfcmjIEbvsR5iXN9GJPuaqQ4iP53OxmOdfxPrMPD2zKYh17OohZJHwcFQPB5kWQeJ/64Cb+Gx8E8p1sNXM9tk2Ik56zDyVufEQMRdwbwMqfNUD0cDhg7TvvHLBFKbzdhZylGrwlsArv8M69/87AiS3XnqJP1oMhGbHhtL73/W9yRDmVQ7hPfCw1ic9wAww1J7f5InUmOIWr2gB4qzahWfCYBsmi2e+mwCyVSGVLGyaxjaLk7QuvZxt35XkowxaXU0fpa1r1WcFwBzbnzsMz+R1BSSVqPk+ais+IYDMPmsO53zbCDJUMYKdHMNuKoAEO8FAAYssMOtn48gmTdDmzR2z16pVhFB64DFzn/oI5JlHtvR5E19RSrWozgBgOn2POUtkqmpqmrTzX2RoUPFNRyAIQtu8lLXvySZYtJeaUgbdQ4AcZkD4AYv/uALv5NkClEnLvLt4XAd1CpO0LrI3ud+MkrJFIJORMG7kUmH9SjeAZhu2e3ufJMkU0jaojEehgw16TIPoM/QtQ+4sYgkizKQ/G02uLoA4LwDADfjiqd+/ivJoit93gdSIwBERNA681m3v07yWria6VHEOQCDdzz0gy3hUNOukQEYNhB17jKP2hepu//hVlA4INoFAACQHQCdASpgAGAAPpE8lkglo6IhM5UckLASCWczf+sAKc+HRsiOvXvv3LuH50QJ1b3i3Gv6p3nWoF3f8zXxVfAG+Sf4T/Ve4B/J/6J/3PZF/kP+v/iPNf+Y/4b9lPgB/k39U/63997Sn7Kexp+r622BxMcDhHgkWsM2AHcNjA/kGsHKM2U+IAsH6pGMqCLtacOfEqIe62OtSo4tEUaB9QBi6HpmanybnuqZgGCljbaUeTRBWHnnv8yBt+9zeFUuzQH3gDHYLxUcKtF66ytM9WHpFgbEukUC7kHA7h/nMxMsbH/4upHEmSv39h4j+y1mnzhkYocAAAD+/K1OfcNecyVstuKiLYt5IkbneQFhDBocYUy/vBk9ZwZqG2c5eiO61D3DmpUX9aTsNVtyhV7Qh+8c2RdZdlijSdm8DO9aqw2XCsuZTNf5WPYtiQwknCZkilpd6rgPtziadS3V/qP8cg3hHHatjijgUI868IPFHGcDGpv1csrzZ+JvF7TjL/q0xXJKQL+NBf1DBbTYwoJmrJ7NGlJPHDHD/l/mNGvTwni8ibqwF3P5SGt+f4cXuOCwIr//gQkBgS/+eGy+av8aKXPDs8l0jrwecsnaB/9gb56oy19TUoXTAPxYVV7pGI5txX/UcF+7DFP+eZ2hlfrnhult3Y6y8DEs4fvUBkr8dwcOeA7pznW/hbAFKgGU2lOFn+KUPdnV6oP3dBFTlEgQM6AEKi8CVV8trP5Jx7zsXtW/kvbpTQUywaSR+/kmBwA2dIbuzYsXT5WK5cl6jvDEwpYmdG9+ghWHCWeNewMdF+UoYh92BIRzSaf2q6eTfnYxDA60XXe+Pnfkw2br6962e7N3V1+n12+rgVLK3iFl88QxtiIvUfU6yZq2bG+drNmRVcntUccz2HhoCdMffsGXt6MruNjSrxW/MQ2/dhzeKc6S07qZhHT07ZCduULRG+hny6VlGWNq6qRI+EHl2XgCu5/XmU3e9m6RAh1ksqzEZPhhVR0Yyvtfue/C8KGUn2RSWvZ04+RoxzgXAOI37AS/GHpVe82Lj/SmT9alouDtRjNqmhX22z+DZZU1ctqAA69D+wn980tVSHs5QhKgRMs6gEzB++8O0Rz00oQm+strUUx/+Qi8STe6sZ19mLHqLJhchj/orkBkbU9hy05DK13/f+t+9g4jI6Ew0Lu6BYJzsnbCk2/RxP721b5V3hK4hy3Zex4JQ/t6s5L+fP4URMTm+qR1HOQ2+qC1qxwaR/HbeS2sh7lO5lIcqCnuInIC5SrrJormpT0upz82fQQS/XpdUNOWR3PSU6neIMTpxe2qfCCZq5ueZUw602WtJbhx7vxm0+NFEVTUkBVPFhOdG4Fg80FsZzjX5I5PXTyT7Dte7KXdSsX82oGdyCocAAIrcL4Uw529bJDqz+VX0mknXGmNRevBMIMWSrRk6infkIK/cIOJBmckNwMgik3NhBmyGtWKFeuD4LLnkJMEFax8REFe3UJEovj2mw1+oFrxVLNui9g8FvH0Paa9vtAtMPyLybQ1zu9kRVdAYNy2VXNZby8pKlFv0G3/KoO8eC6JORPTSpqFCEZCxAifw+7547BwyNgUm1JsDn+lXmrsw2dsEu5bMT89r3FakyUZOjfuBKqMqXYKnD/hNPEu++wtxdk4/lvrl/scOkEU/m0MbhukgKYgZKl4OcbFgEe5RsGoeU2IBM8OcQlhO+154vrw4+xf//9LUxGnYmuPXDfk9j6DXhAGl1FEAHHLuC3nf6Uo9KMBwwhrca0q89RNIk4dYn0ozNRkJhc+GSHnnDhT9URQ1BNQanrov4GAgrRrshTcpQFf0v3rkt2or3abfMv1J10Qd7B23ONLWssDQFCSG/Au7XeUvNMeRmG9fhFh2xUDl7MEoBOxAJS1ccLh3SofYed3nZo+AGX/IZfWLiwbDii96Hl0F/HiCcgeBlVSFNbAwSVBGXZg7+Y4rI4mqJ7vbhmnYR2P60BvA6mn0ngAAAAA']
 ];
-const RULES=['احترام جميع الأعضاء وعدم الإساءة لأي شخص.','يمنع السبام أو تكرار الرسائل بشكل مزعج.','يمنع السب والشتم وخطاب الكراهية.','يمنع نشر أي محتوى غير لائق أو +18.','استخدم الرومات الصحيحة لكل موضوع.','يمنع الإعلان أو النشر بدون إذن من الإدارة.','الالتزام بتعليمات الإدارة والمشرفين.','حافظ على أجواء السيرفر الودية والمنظمة.'];
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const $=id=>document.getElementById(id);
+$('gameList').innerHTML=GAMES.map(g=>`<div class="game" style="background:linear-gradient(145deg,${g[2]} 0%,${g[3]} 100%)"><img class="gw" src="${g[4]}" alt=""><span class="gi"><img src="${g[4]}" alt="${g[0]}"></span><span><b>${g[0]}</b><small>${g[1]}</small></span></div>`).join('');
 
-$('accList').innerHTML=ACC.map(a=>`<a class="acc gl gc" href="${a[3]}"><span class="ico">${IC[a[0]]}</span><span><b>${a[1]}</b><span>${esc(a[2])}</span></span></a>`).join('');
-$('gameList').innerHTML=GAMES.map(g=>`<div class="game gc" style="background:linear-gradient(145deg,${g[2]} 0%,${g[3]} 100%)"><img class="gw" src="${g[4]}" alt=""><span class="gi"><img src="${g[4]}" alt="${g[0]}"></span><span><b>${g[0]}</b><small>${g[1]}</small></span></div>`).join('');
+const RULES=['احترام جميع الأعضاء وعدم الإساءة لأي شخص.','يمنع السبام أو تكرار الرسائل بشكل مزعج.','يمنع السب والشتم وخطاب الكراهية.','يمنع نشر أي محتوى غير لائق أو +18.','استخدم الرومات الصحيحة لكل موضوع.','يمنع الإعلان أو النشر بدون إذن من الإدارة.','الالتزام بتعليمات الإدارة والمشرفين.','حافظ على أجواء السيرفر الودية والمنظمة.'];
 $('ruleList').innerHTML=RULES.map((r,i)=>`<li><i>${i+1}</i>${esc(r)}</li>`).join('');
 
+/* بيانات Kick */
+const K='https://kick.com/api/v2/channels/1imood';
+let live=null,chatroom=1087230;
+const setTxt=(id,v)=>{const e=$(id);if(e)e.textContent=v};
+function up(){if(!live||!live.start)return'—';let s=Math.max(0,Math.floor((Date.now()-new Date(live.start))/1000));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return String(h).padStart(2,'0')+':'+String(m).padStart(2,'0')+':'+String(x).padStart(2,'0')}
+function renderLive(){
+const on=!!live;
+for(const id of ['livePill','kPill'])$(id).classList.toggle('on',on);
+setTxt('livePillTx',on?'LIVE · '+fmt(live.viewers):'أوفلاين');
+setTxt('kPillTx',on?'مباشر الحين':'أوفلاين');
+setTxt('kStatus',on?('متصل الحين'+(live.cat?' • '+live.cat:'')):'البث الأساسي والتفاعل المباشر');
+setTxt('kViewers',on?fmt(live.viewers):'—');
+setTxt('kBtn',on?'مباشر الحين — ادخل البث':'تابعني على Kick');
+setTxt('heroCtaTx',on?'ادخل اللايف الحين':'قناتي على Kick');
+$('hLiveChip').style.display=on?'':'none';setTxt('hViewers',on?fmt(live.viewers):'0');
+setTxt('thSub',on?(fmt(live.viewers)+' مشاهد الحين'):'البث يطلع هنا أول ما أفتح لايف');
+setTxt('sTitle',on?(live.title||'لايف الحين'):'1IMOOD · أوفلاين');
+for(const [id,val] of [['sCat',on&&live.cat],['sUp',on],['sView',on]]){$(id).style.display=val?'':'none'}
+if(on){setTxt('sCat',live.cat||'');setTxt('sView',fmt(live.viewers)+' مشاهد');
+ if(!$('player').querySelector('iframe')){$('player').insertAdjacentHTML('afterbegin','<iframe src="https://player.kick.com/1imood?autoplay=true&muted=true" allowfullscreen allow="autoplay; fullscreen" title="بث 1IMOOD المباشر"></iframe>');}
+ $('offCard').style.display='none';
+}else{const f=$('player').querySelector('iframe');if(f)f.remove();$('offCard').style.display='';}
+}
+setInterval(()=>{const u=up();setTxt('kUptime',live?u:'—');setTxt('sUp',u)},1000);
+async function kick(){try{const r=await fetch(K,{cache:'no-store'});if(!r.ok)return;const ch=await r.json();if(ch.chatroom?.id&&ch.chatroom.id!==chatroom){chatroom=ch.chatroom.id;connectChat();}
+const f=fmt(ch.followers_count??ch.followersCount);for(const id of ['hFollow','sFollow','kFollow'])setTxt(id,f);
+const ls=ch.livestream;live=ls?{viewers:ls.viewer_count,title:ls.session_title||'',cat:ls.categories?.[0]?.name||'',start:ls.start_time?ls.start_time.replace(' ','T')+'Z':ls.created_at}:null;renderLive();}catch(e){}}
+async function discord(){try{const r=await fetch('https://discord.com/api/v9/invites/1imood?with_counts=true');if(!r.ok)return;const d=await r.json();const m=fmt(d.approximate_member_count),o=fmt(d.approximate_presence_count);for(const id of ['hMembers','sMembers','cMembers','socDc'])setTxt(id,m);for(const id of ['sOnline','cOnline'])setTxt(id,o);}catch(e){}}
+
+/* الكليبات */
 const fmtDur=s=>{s=Math.round(+s||0);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const ago=d=>{const t=(Date.now()-new Date(d))/864e5;if(!(t>=0))return'';if(t<1)return'اليوم';if(t<2)return'أمس';if(t<30)return'قبل '+Math.floor(t)+' يوم';if(t<365)return'قبل '+Math.floor(t/30)+' شهر';return'قبل '+Math.floor(t/365)+' سنة'};
-let CLIPS=[];
-function renderClips(list){
-CLIPS=list||[];
-$('clipList').innerHTML=CLIPS.length?CLIPS.map((c,i)=>`<button type="button" class="clip" data-i="${i}" aria-label="شغّل ${esc(c.title)}">
-${c.thumb?`<img loading="lazy" src="${esc(c.thumb)}" alt="">`:''}<span class="sh"></span>
-<span class="tag">Kick</span><span class="dur">${fmtDur(c.duration)}</span>
-<span class="play"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4 L20 12 L7 20 Z" fill="#fff"/></svg></span>
-<span class="meta"><b>${esc(c.title)}</b><span>${c.views!=null?esc(c.views)+' مشاهدة · ':''}${ago(c.created)}</span></span></button>`).join('')
-:'<div class="empty gl">ما فيه كليبات للحين</div>';
-}
-function renderLive(l){
-const on=!!(l&&l.is_live);
-$('chip').classList.toggle('on',on);
-$('chipText').textContent=on?'LIVE الحين على Kick و TikTok':'أوفلاين حالياً';
-$('cta').textContent=on?'ادخل اللايف الحين':'قناتي على Kick';
-const box=$('live');
-if(on){
-if(!$('liveFrame').firstChild)$('liveFrame').innerHTML='<iframe src="https://player.kick.com/1imood?autoplay=true&muted=true" allowfullscreen allow="autoplay; fullscreen" title="بث 1IMOOD المباشر"></iframe>';
-$('liveTitle').textContent=l.title||'لايف الحين';
-$('liveMeta').textContent=[l.category,l.viewers!=null?l.viewers+' مشاهد':'','اضغط على البث وتنتقل للمنصة'].filter(Boolean).join(' · ');
-if(l.thumb)$('tikThumb').src=l.thumb;
-box.classList.add('show');
-}else{box.classList.remove('show');$('liveFrame').innerHTML='';}
-}
-function apply(d){
-if(!d)return;
-if(d.clips)renderClips(d.clips);
-if('live' in d)renderLive(d.live);
-if(d.discord){$('members').textContent=d.discord.members??'—';$('online').textContent=d.discord.online??'—';}
-if(d.updated){$('upd').textContent='آخر تحديث: '+new Date(d.updated).toLocaleString('ar-SA',{dateStyle:'medium',timeStyle:'short'});}
-}
-const DIRECT={live:false,clips:false,dc:false};
-async function load(){try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(r.ok){const d=await r.json();if(DIRECT.clips)delete d.clips;if(DIRECT.live)delete d.live;if(DIRECT.dc)delete d.discord;apply(d);}}catch(e){}}
-/* تحديث مباشر من Kick: حالة البث كل 15 ثانية */
-const K='https://kick.com/api/v2/channels/1imood';
-async function liveNow(){try{const r=await fetch(K,{cache:'no-store'});if(!r.ok)return;const ls=(await r.json()).livestream;DIRECT.live=true;renderLive(ls?{is_live:true,title:ls.session_title||'',viewers:ls.viewer_count??null,category:ls.categories?.[0]?.name||'',thumb:ls.thumbnail?.url||''}:{is_live:false});}catch(e){}}
-let lastClips='';
-async function clipsNow(){try{const r=await fetch(K+'/clips?sort=date&time=all',{cache:'no-store'});if(!r.ok)return;const arr=((await r.json()).clips||[]).slice(0,12).map(x=>({id:x.id,title:x.title,thumb:x.thumbnail_url,video:x.clip_url||x.video_url,duration:x.duration,views:x.views??x.view_count??null,created:x.created_at}));if(!arr.length)return;DIRECT.clips=true;const k=JSON.stringify(arr);if(k!==lastClips){lastClips=k;renderClips(arr);}}catch(e){}}
-async function dcNow(){try{const r=await fetch('https://discord.com/api/v9/invites/1imood?with_counts=true');if(!r.ok)return;const d=await r.json();DIRECT.dc=true;$('members').textContent=d.approximate_member_count;$('online').textContent=d.approximate_presence_count;}catch(e){}}
-load();liveNow();clipsNow();dcNow();
-setInterval(liveNow,15000);setInterval(clipsNow,120000);setInterval(dcNow,60000);setInterval(load,300000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden){liveNow();clipsNow();}});
+let CLIPS=[],lastK='';
+function renderClips(list){CLIPS=list||[];const k=JSON.stringify(CLIPS);if(k===lastK)return;lastK=k;
+$('clipList').innerHTML=CLIPS.length?CLIPS.map((c,i)=>`<button type="button" class="clip" data-i="${i}" aria-label="شغّل ${esc(c.title)}">${c.thumb?`<img loading="lazy" src="${esc(c.thumb)}" alt="">`:''}<span class="shd"></span><span class="tg t1">KICK</span><span class="tg t2">${fmtDur(c.duration)}</span><span class="pl"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M7 4 20 12 7 20Z" fill="#fff"/></svg></span><span class="mt"><b>${esc(c.title)}</b><span>${c.views!=null?esc(c.views)+' مشاهدة · ':''}${ago(c.created)}</span></span></button>`).join(''):'<div class="empty">ما فيه كليبات للحين</div>';}
+async function clips(){try{const r=await fetch(K+'/clips?sort=date&time=all',{cache:'no-store'});if(r.ok){const a=((await r.json()).clips||[]).slice(0,9).map(x=>({id:x.id,title:x.title,thumb:x.thumbnail_url,video:x.clip_url||x.video_url,duration:x.duration,views:x.views??x.view_count,created:x.created_at}));if(a.length){renderClips(a);return;}}}catch(e){}
+try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(r.ok){const d=await r.json();if(d.clips&&!CLIPS.length)renderClips(d.clips);if(d.updated)setTxt('upd','آخر تحديث: '+new Date(d.updated).toLocaleDateString('ar-SA'));}}catch(e){}}
+
+/* شات Kick المباشر */
+let ws=null,ping=null,count=0;
+function chatState(t,on){setTxt('chatStateTx',t);$('chatState').classList.toggle('on',!!on)}
+function emotes(s){return esc(s).replace(/\[emote:(\d+):([^\]]*)\]/g,(m,id,n)=>`<img src="https://files.kick.com/emotes/${id}/fullsize" alt="${n}" title="${n}">`)}
+function addMsg(d){const box=$('msgs');const e=$('chatEmpty');if(e)e.remove();const u=d.sender||{};const col=/^#[0-9a-f]{3,8}$/i.test(u.identity?.color||'')?u.identity.color:'#5CC8FF';
+const div=document.createElement('div');div.className='msg';div.innerHTML=`<b style="color:${col}">${esc(u.username||'')}</b><span class="tx">${emotes(d.content||'')}</span>`;div.dataset.id=d.id||'';
+const near=box.scrollHeight-box.scrollTop-box.clientHeight<80;box.appendChild(div);while(box.children.length>60)box.firstChild.remove();if(near)box.scrollTop=box.scrollHeight;}
+function connectChat(){try{if(ws)ws.close();}catch(e){}clearInterval(ping);
+ws=new WebSocket('wss://ws-us2.pusher.com/app/34bf7a0ff419a2a775b9?protocol=7&client=js&version=8.4.0&flash=false');
+ws.onopen=()=>chatState('متصل',true);
+ws.onmessage=ev=>{let m;try{m=JSON.parse(ev.data)}catch(e){return}
+if(m.event==='pusher:connection_established'){ws.send(JSON.stringify({event:'pusher:subscribe',data:{auth:'',channel:'chatrooms.'+chatroom+'.v2'}}));}
+else if(m.event==='App\\Events\\ChatMessageEvent'){try{addMsg(JSON.parse(m.data))}catch(e){}}
+else if(m.event==='App\\Events\\MessageDeletedEvent'){try{const id=JSON.parse(m.data).message?.id;const el=[...$('msgs').children].find(x=>x.dataset.id===id);el&&el.remove()}catch(e){}}};
+ws.onclose=()=>{chatState('يعيد الاتصال…',false);setTimeout(connectChat,5000)};
+ping=setInterval(()=>{try{ws.readyState===1&&ws.send(JSON.stringify({event:'pusher:ping',data:{}}))}catch(e){}},60000);}
 
 /* مشغل الكليبات */
 const modal=$('modal'),vid=$('vid');let hls=null,hlsLib=null;
-function loadHls(){return hlsLib||(hlsLib=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js';s.onload=()=>ok(window.Hls);s.onerror=no;document.head.appendChild(s);}));}
-async function openClip(c){
-$('mTitle').textContent=c.title||'';
-$('mOpen').href='https://kick.com/1imood/clips/'+encodeURIComponent(c.id||'');
-modal.classList.add('show');$('mClose').focus();
-const src=c.video||'';
-try{
-if(/\.m3u8/.test(src)){
-let H=null;try{H=await loadHls();}catch(e){}
-if(H&&H.isSupported()){hls=new H();hls.loadSource(src);hls.attachMedia(vid);hls.on(H.Events.ERROR,(e,d)=>{if(d.fatal)fail();});}
-else if(vid.canPlayType('application/vnd.apple.mpegurl')){vid.src=src;}else fail();
-}else{vid.src=src;}
-vid.play().catch(()=>{});
-}catch(e){fail();}
-}
-function fail(){closeClip();window.location.href=$('mOpen').href;}
-function closeClip(){modal.classList.remove('show');vid.pause();if(hls){hls.destroy();hls=null;}vid.removeAttribute('src');vid.load();}
-$('clipList').addEventListener('click',e=>{const b=e.target.closest('.clip');if(b)openClip(CLIPS[+b.dataset.i]);});
-$('mClose').addEventListener('click',closeClip);
-modal.addEventListener('click',e=>{if(e.target===modal)closeClip();});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('show'))closeClip();});
+function loadHls(){return hlsLib||(hlsLib=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js';s.onload=()=>ok(window.Hls);s.onerror=no;document.head.appendChild(s);}))}
+async function openClip(c){if(!c)return;setTxt('mTitle',c.title||'');$('mOpen').href='https://kick.com/1imood/clips/'+encodeURIComponent(c.id||'');modal.classList.add('show');$('mClose').focus();const src=c.video||'';
+try{if(/\.m3u8/.test(src)){let H=null;try{H=await loadHls()}catch(e){}if(H&&H.isSupported()){hls=new H();hls.loadSource(src);hls.attachMedia(vid);hls.on(H.Events.ERROR,(e,d)=>{if(d.fatal)fail()})}else if(vid.canPlayType('application/vnd.apple.mpegurl')){vid.src=src}else fail()}else vid.src=src;vid.play().catch(()=>{})}catch(e){fail()}}
+function fail(){closeClip();location.href=$('mOpen').href}
+function closeClip(){modal.classList.remove('show');vid.pause();if(hls){hls.destroy();hls=null}vid.removeAttribute('src');vid.load()}
+$('clipList').addEventListener('click',e=>{const b=e.target.closest('.clip');if(b)openClip(CLIPS[+b.dataset.i])});
+$('mClose').addEventListener('click',closeClip);modal.addEventListener('click',e=>{if(e.target===modal)closeClip()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('show'))closeClip()});
+
+/* مشاركة */
+$('share').addEventListener('click',async()=>{const url='https://1imood.github.io';try{if(navigator.share){await navigator.share({title:'1IMOOD',url});return}await navigator.clipboard.writeText(url)}catch(e){}const t=$('toast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200)});
+
+kick();discord();clips();connectChat();renderLive();
+setInterval(kick,15000);setInterval(discord,60000);setInterval(clips,120000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){kick();clips()}});
 }
 </script>
 </body>
