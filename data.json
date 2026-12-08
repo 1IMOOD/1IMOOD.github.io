@@ -2,7 +2,7 @@
  "live": {
   "is_live": true,
   "title": "مباراة النصر ثم الاهلي ثم السيتي و برشلونه",
-  "viewers": 10,
+  "viewers": 11,
   "category": "Just Chatting"
  },
  "clips": [
@@ -62,8 +62,8 @@
   }
  ],
  "discord": {
-  "members": 760,
-  "online": 91
+  "members": 766,
+  "online": 90
  },
- "updated": "2026-12-08T16:28:18.362Z"
+ "updated": "2026-12-08T17:30:06.601Z"
 }
