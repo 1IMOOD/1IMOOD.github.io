@@ -1,9 +1,6 @@
 {
  "live": {
-  "is_live": true,
-  "title": "مباراة السيتي وبرشلونة",
-  "viewers": 2,
-  "category": "Just Chatting"
+  "is_live": false
  },
  "clips": [
   {
@@ -62,8 +59,8 @@
   }
  ],
  "discord": {
-  "members": 768,
-  "online": 79
+  "members": 767,
+  "online": 64
  },
- "updated": "2026-12-08T21:24:23.667Z"
+ "updated": "2026-12-08T22:25:12.534Z"
 }
