@@ -2,7 +2,7 @@
  "live": {
   "is_live": true,
   "title": "مباراة مدريد و ارسنال",
-  "viewers": 9,
+  "viewers": 2,
   "category": "Just Chatting"
  },
  "clips": [
@@ -62,8 +62,8 @@
   }
  ],
  "discord": {
-  "members": 766,
-  "online": 106
+  "members": 769,
+  "online": 92
  },
- "updated": "2026-12-09T20:25:39.517Z"
+ "updated": "2026-12-09T21:36:24.667Z"
 }
