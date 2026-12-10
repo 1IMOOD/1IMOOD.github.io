@@ -1,6 +1,9 @@
 {
  "live": {
-  "is_live": false
+  "is_live": true,
+  "title": "العوده من الاعتزال؟",
+  "viewers": 8,
+  "category": "Just Chatting"
  },
  "clips": [
   {
@@ -59,8 +62,8 @@
   }
  ],
  "discord": {
-  "members": 767,
-  "online": 105
+  "members": 766,
+  "online": 109
  },
- "updated": "2026-12-10T17:32:17.567Z"
+ "updated": "2026-12-10T18:55:52.196Z"
 }
