@@ -1,9 +1,6 @@
 {
  "live": {
-  "is_live": true,
-  "title": "العوده من الاعتزال؟",
-  "viewers": 6,
-  "category": "Rocket League"
+  "is_live": false
  },
  "clips": [
   {
@@ -63,7 +60,7 @@
  ],
  "discord": {
   "members": 766,
-  "online": 107
+  "online": 95
  },
- "updated": "2026-12-10T20:20:13.471Z"
+ "updated": "2026-12-10T21:46:04.242Z"
 }
