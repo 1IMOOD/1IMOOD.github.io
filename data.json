@@ -1,6 +1,9 @@
 {
  "live": {
-  "is_live": false
+  "is_live": true,
+  "title": "نلعب ثم الاتحاد والاهلي",
+  "viewers": 6,
+  "category": "Just Chatting"
  },
  "clips": [
   {
@@ -59,8 +62,8 @@
   }
  ],
  "discord": {
-  "members": 765,
-  "online": 109
+  "members": 768,
+  "online": 113
  },
- "updated": "2026-12-11T16:37:19.107Z"
+ "updated": "2026-12-11T18:04:28.581Z"
 }
