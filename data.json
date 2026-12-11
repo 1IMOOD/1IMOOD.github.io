@@ -1,9 +1,6 @@
 {
  "live": {
-  "is_live": true,
-  "title": "خلّها على الله",
-  "viewers": 12,
-  "category": "Rocket League"
+  "is_live": false
  },
  "clips": [
   {
@@ -63,7 +60,7 @@
  ],
  "discord": {
   "members": 771,
-  "online": 109
+  "online": 103
  },
- "updated": "2026-12-11T20:44:43.359Z"
+ "updated": "2026-12-11T21:48:29.220Z"
 }
