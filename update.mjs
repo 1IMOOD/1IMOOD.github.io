@@ -8,6 +8,17 @@ try {
   const ch = await get('https://kick.com/api/v2/channels/1imood');
   const ls = ch.livestream;
   out.live = ls ? { is_live: true, title: ls.session_title || '', viewers: ls.viewer_count ?? null, category: ls.categories?.[0]?.name || '' } : { is_live: false };
+  // سجل البثوث: يستخدمه الموقع لـ "آخر بث" و"متى أبث"
+  const hist = Array.isArray(old.history) ? old.history.map((x) => ({ ...x })) : [];
+  if (ls) {
+    const s = ls.start_time ? new Date(ls.start_time.replace(' ', 'T') + 'Z').toISOString() : new Date().toISOString();
+    const now = new Date().toISOString();
+    const cat = ls.categories?.[0]?.name || '';
+    const last = hist[hist.length - 1];
+    if (last && last.s === s) { last.e = now; last.p = Math.max(last.p || 0, ls.viewer_count || 0); if (cat) last.c = cat; }
+    else hist.push({ s, e: now, c: cat, p: ls.viewer_count || 0 });
+  }
+  out.history = hist.slice(-60);
 } catch (e) { console.log('live:', e.message); }
 try {
   const c = await get('https://kick.com/api/v2/channels/1imood/clips?sort=date&time=all');
