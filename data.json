@@ -1,9 +1,6 @@
 {
  "live": {
-  "is_live": true,
-  "title": "الاهلي والقادسيه",
-  "viewers": 5,
-  "category": "Rocket League"
+  "is_live": false
  },
  "clips": [
   {
@@ -62,10 +59,10 @@
   }
  ],
  "discord": {
-  "members": 764,
-  "online": 124
+  "members": 765,
+  "online": 115
  },
- "updated": "2026-12-19T16:11:35.375Z",
+ "updated": "2026-12-19T16:52:49.137Z",
  "history": [
   {
    "s": "2026-12-19T15:44:42.000Z",
