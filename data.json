@@ -1,6 +1,9 @@
 {
  "live": {
-  "is_live": false
+  "is_live": true,
+  "title": "نلعب ثم نتابع الهلال والنصر",
+  "viewers": 8,
+  "category": "Just Chatting"
  },
  "clips": [
   {
@@ -59,16 +62,22 @@
   }
  ],
  "discord": {
-  "members": 764,
-  "online": 75
+  "members": 768,
+  "online": 109
  },
- "updated": "2027-01-01T10:18:30.662Z",
+ "updated": "2027-01-01T18:19:53.014Z",
  "history": [
   {
    "s": "2026-12-19T15:44:42.000Z",
    "e": "2026-12-19T16:11:34.757Z",
    "c": "Rocket League",
    "p": 5
+  },
+  {
+   "s": "2027-01-01T15:33:12.000Z",
+   "e": "2027-01-01T18:19:52.602Z",
+   "c": "Just Chatting",
+   "p": 8
   }
  ]
 }
